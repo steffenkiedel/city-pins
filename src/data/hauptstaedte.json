@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "land": "Deutschland",
+    "land_id": "DE",
+    "kontinent": "Europa",
+    "koordinaten": [
+      13.405,
+      52.52
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Berlin ist die Hauptstadt und größte Stadt Deutschlands mit über 3,7 Millionen Einwohnern. Sie war von 1961 bis 1989 durch die Berliner Mauer geteilt.",
+    "fun_fact": "Berlin hat neunmal mehr Brücken als Venedig."
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "land": "Frankreich",
+    "land_id": "FR",
+    "kontinent": "Europa",
+    "koordinaten": [
+      2.35,
+      48.86
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Paris ist die Hauptstadt Frankreichs und eine der meistbesuchten Städte der Welt. Der Eiffelturm war bei seiner Eröffnung 1889 das höchste Bauwerk der Welt.",
+    "fun_fact": "Der Eiffelturm wächst im Sommer um bis zu 15 cm – weil Metall sich bei Hitze ausdehnt."
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "land": "Vereinigtes Königreich",
+    "land_id": "GB",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -0.12,
+      51.51
+    ],
+    "schwierigkeit": "einfach",
+    "info": "London ist die Hauptstadt des Vereinigten Königreichs und eine der wichtigsten Finanzmetropolen der Welt.",
+    "fun_fact": "Die Londoner U-Bahn ist die älteste der Welt – sie wurde 1863 eröffnet."
+  },
+  {
+    "id": "rom",
+    "name": "Rom",
+    "land": "Italien",
+    "land_id": "IT",
+    "kontinent": "Europa",
+    "koordinaten": [
+      12.5,
+      41.9
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Rom ist die Hauptstadt Italiens und war die Hauptstadt des Römischen Reiches. Die Stadt enthält mit dem Vatikan einen eigenen Staat.",
+    "fun_fact": "In Rom werden täglich etwa 3.000 Münzen in den Trevi-Brunnen geworfen – das ergibt über eine Million Euro pro Jahr."
+  },
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "land": "Spanien",
+    "land_id": "ES",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -3.7,
+      40.42
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Madrid ist die Hauptstadt Spaniens und liegt geografisch fast genau in der Mitte des Landes. Es ist die höchstgelegene Hauptstadt der EU.",
+    "fun_fact": "Madrid ist die höchstgelegene Hauptstadt der Europäischen Union auf 667 Metern Höhe."
+  },
+  {
+    "id": "lissabon",
+    "name": "Lissabon",
+    "land": "Portugal",
+    "land_id": "PT",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -9.14,
+      38.72
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Lissabon ist die Hauptstadt Portugals und die westlichste Hauptstadt des europäischen Festlandes.",
+    "fun_fact": "Lissabon ist auf sieben Hügeln gebaut – genau wie Rom."
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "land": "Niederlande",
+    "land_id": "NL",
+    "kontinent": "Europa",
+    "koordinaten": [
+      4.9,
+      52.37
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Amsterdam ist die Hauptstadt der Niederlande. Die Stadt hat über 100 Kilometer Kanäle und mehr Fahrräder als Einwohner.",
+    "fun_fact": "Amsterdam hat mehr Museen pro Einwohner als jede andere Stadt der Welt."
+  },
+  {
+    "id": "bruessel",
+    "name": "Brüssel",
+    "land": "Belgien",
+    "land_id": "BE",
+    "kontinent": "Europa",
+    "koordinaten": [
+      4.35,
+      50.85
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Brüssel ist die Hauptstadt Belgiens und gleichzeitig der inoffizielle Sitz der EU und der NATO.",
+    "fun_fact": "Brüssel hat das meiste Comic-Wandgemälde aller europäischen Städte – über 50 riesige Wandbilder."
+  },
+  {
+    "id": "wien",
+    "name": "Wien",
+    "land": "Österreich",
+    "land_id": "AT",
+    "kontinent": "Europa",
+    "koordinaten": [
+      16.37,
+      48.21
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Wien ist die Hauptstadt Österreichs und war einst die Hauptstadt des riesigen Habsburgerreichs. Es ist bekannt für seine Musik und Kaffeehäuser.",
+    "fun_fact": "Wien ist laut verschiedenen Rankings die lebenswerteste Stadt der Welt – seit Jahren auf Platz 1."
+  },
+  {
+    "id": "bern",
+    "name": "Bern",
+    "land": "Schweiz",
+    "land_id": "CH",
+    "kontinent": "Europa",
+    "koordinaten": [
+      7.45,
+      46.95
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Bern ist die Bundeshauptstadt der Schweiz (offiziell 'Bundesstadt'). Die Altstadt ist UNESCO-Weltkulturerbe.",
+    "fun_fact": "Bern heißt auf Deutsch 'Bär' – und die Stadt hat echte Bären in einem Bärengehege mitten in der Stadt."
+  },
+  {
+    "id": "warschau",
+    "name": "Warschau",
+    "land": "Polen",
+    "land_id": "PL",
+    "kontinent": "Europa",
+    "koordinaten": [
+      21.01,
+      52.23
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Warschau ist die Hauptstadt Polens. Die Altstadt wurde nach dem Zweiten Weltkrieg komplett wiederaufgebaut und ist UNESCO-Welterbe.",
+    "fun_fact": "Warschaus Altstadt wurde im Zweiten Weltkrieg zu 85% zerstört und danach originalgetreu wieder aufgebaut."
+  },
+  {
+    "id": "washington",
+    "name": "Washington D.C.",
+    "land": "USA",
+    "land_id": "US",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -77.04,
+      38.91
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Washington D.C. ist die Hauptstadt der USA. 'D.C.' steht für 'District of Columbia' und es ist kein Bundesstaat.",
+    "fun_fact": "Washington D.C. wurde speziell als Hauptstadt geplant und gebaut – keine andere Stadt der USA wurde so entworfen."
+  },
+  {
+    "id": "ottawa",
+    "name": "Ottawa",
+    "land": "Kanada",
+    "land_id": "CA",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -75.7,
+      45.42
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Ottawa ist die Hauptstadt Kanadas, nicht Toronto oder Vancouver, wie viele denken. Sie liegt in der Provinz Ontario.",
+    "fun_fact": "Ottawa hat den längsten Eislaufkanal der Welt – der Rideau Canal friert im Winter zu und ist 7,8 km lang."
+  },
+  {
+    "id": "mexiko_stadt",
+    "name": "Mexiko-Stadt",
+    "land": "Mexiko",
+    "land_id": "MX",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -99.13,
+      19.43
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Mexiko-Stadt ist eine der größten Metropolregionen der Welt mit über 22 Millionen Einwohnern. Sie liegt auf einer Höhe von 2.240 Metern.",
+    "fun_fact": "Mexiko-Stadt sinkt jedes Jahr um bis zu 30 cm – sie wurde auf einem ausgetrockneten See gebaut."
+  },
+  {
+    "id": "brasilia",
+    "name": "Brasília",
+    "land": "Brasilien",
+    "land_id": "BR",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -47.93,
+      -15.78
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Brasília ist die Hauptstadt Brasiliens. Sie wurde komplett neu gebaut und 1960 als Hauptstadt eingeweiht – aus dem Nichts in der Savanne.",
+    "fun_fact": "Brasília wurde in nur 41 Monaten von Grund auf neu gebaut – ein einmaliges Stadtplanungsprojekt."
+  },
+  {
+    "id": "buenos_aires",
+    "name": "Buenos Aires",
+    "land": "Argentinien",
+    "land_id": "AR",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -58.38,
+      -34.61
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Buenos Aires ist die Hauptstadt Argentiniens und eine der größten Städte Lateinamerikas. Sie wird das 'Paris Südamerikas' genannt.",
+    "fun_fact": "Buenos Aires hat die meisten Buchhandlungen pro Einwohner weltweit."
+  },
+  {
+    "id": "peking",
+    "name": "Peking",
+    "land": "China",
+    "land_id": "CN",
+    "kontinent": "Asien",
+    "koordinaten": [
+      116.41,
+      39.91
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Peking (Beijing) ist die Hauptstadt Chinas und eine der ältesten Städte der Welt. Die Verbotene Stadt ist der größte erhaltene Palastkomplex der Welt.",
+    "fun_fact": "Peking hat mehr UNESCO-Welterbestätten als jede andere Stadt der Welt."
+  },
+  {
+    "id": "tokio",
+    "name": "Tokio",
+    "land": "Japan",
+    "land_id": "JP",
+    "kontinent": "Asien",
+    "koordinaten": [
+      139.69,
+      35.69
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Tokio ist die Hauptstadt Japans und die bevölkerungsreichste Stadtregion der Welt mit über 37 Millionen Menschen.",
+    "fun_fact": "Tokio hat mehr Michelin-Sterne als Paris – es ist die Stadt mit den meisten Sternerestaurants weltweit."
+  },
+  {
+    "id": "neu_delhi",
+    "name": "Neu-Delhi",
+    "land": "Indien",
+    "land_id": "IN",
+    "kontinent": "Asien",
+    "koordinaten": [
+      77.21,
+      28.61
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Neu-Delhi ist die Hauptstadt Indiens. Die Stadt ist Teil der Megastadt Delhi, die über 30 Millionen Einwohner hat.",
+    "fun_fact": "Delhi hat mehr Moscheen als jede andere Stadt der Welt – über 1.300."
+  },
+  {
+    "id": "moskau",
+    "name": "Moskau",
+    "land": "Russland",
+    "land_id": "RU",
+    "kontinent": "Europa",
+    "koordinaten": [
+      37.62,
+      55.75
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Moskau ist die Hauptstadt Russlands und die größte Stadt Europas. Der Rote Platz mit dem Kreml ist das Herz der Stadt.",
+    "fun_fact": "Die Moskauer Metro ist eine der meistgenutzten U-Bahnen der Welt – und ihre Bahnhöfe sind wie Kunstmuseen ausgebaut."
+  },
+  {
+    "id": "canberra",
+    "name": "Canberra",
+    "land": "Australien",
+    "land_id": "AU",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      149.13,
+      -35.28
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Canberra ist die Hauptstadt Australiens – nicht Sydney, wie viele denken. Sie wurde 1913 als Kompromiss zwischen Sydney und Melbourne gegründet.",
+    "fun_fact": "Canberra wurde speziell als Hauptstadt geplant, nachdem Sydney und Melbourne sich nicht einigen konnten, wer Hauptstadt werden sollte."
+  },
+  {
+    "id": "pretoria",
+    "name": "Pretoria",
+    "land": "Südafrika",
+    "land_id": "ZA",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      28.19,
+      -25.75
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Pretoria ist die Verwaltungshauptstadt Südafrikas. Südafrika ist besonders, weil es drei Hauptstädte hat.",
+    "fun_fact": "Südafrika ist das einzige Land der Welt mit drei Hauptstädten – Pretoria (Verwaltung), Kapstadt (Parlament) und Bloemfontein (Justiz)."
+  },
+  {
+    "id": "kairo",
+    "name": "Kairo",
+    "land": "Ägypten",
+    "land_id": "EG",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      31.25,
+      30.06
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Kairo ist die Hauptstadt Ägyptens und die größte Stadt Afrikas. Die Pyramiden von Gizeh liegen direkt am Stadtrand.",
+    "fun_fact": "Kairo bedeutet auf Arabisch 'der Siegreiche'."
+  },
+  {
+    "id": "ankara",
+    "name": "Ankara",
+    "land": "Türkei",
+    "land_id": "TR",
+    "kontinent": "Asien",
+    "koordinaten": [
+      32.86,
+      39.93
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Ankara ist die Hauptstadt der Türkei – nicht Istanbul, wie viele glauben. Istanbul ist zwar größer, aber nicht die Hauptstadt.",
+    "fun_fact": "Ankara wurde erst 1923 zur Hauptstadt erklärt, als Atatürk die moderne Türkei gründete."
+  },
+  {
+    "id": "athen",
+    "name": "Athen",
+    "land": "Griechenland",
+    "land_id": "GR",
+    "kontinent": "Europa",
+    "koordinaten": [
+      23.73,
+      37.98
+    ],
+    "schwierigkeit": "einfach",
+    "info": "Athen ist die Hauptstadt Griechenlands und eine der ältesten Städte der Welt. Die Akropolis thront über der Stadt.",
+    "fun_fact": "Athen ist eine der ältesten Städte der Welt mit über 3.000 Jahren kontinuierlicher Besiedlung."
+  },
+  {
+    "id": "stockholm",
+    "name": "Stockholm",
+    "land": "Schweden",
+    "land_id": "SE",
+    "kontinent": "Europa",
+    "koordinaten": [
+      18.07,
+      59.33
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Stockholm ist die Hauptstadt Schwedens. Sie liegt auf 14 Inseln zwischen dem Mälarsee und der Ostsee.",
+    "fun_fact": "Stockholm wurde auf 14 Inseln gebaut und hat über 50 Brücken."
+  },
+  {
+    "id": "oslo",
+    "name": "Oslo",
+    "land": "Norwegen",
+    "land_id": "NO",
+    "kontinent": "Europa",
+    "koordinaten": [
+      10.74,
+      59.91
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Oslo ist die Hauptstadt Norwegens und liegt am Ende des Oslofjords. Es ist eine der teuersten Städte der Welt.",
+    "fun_fact": "Oslo ist die grünste Hauptstadt Europas – über 40% der Stadt sind Wald und Grünflächen."
+  },
+  {
+    "id": "kopenhagen",
+    "name": "Kopenhagen",
+    "land": "Dänemark",
+    "land_id": "DK",
+    "kontinent": "Europa",
+    "koordinaten": [
+      12.57,
+      55.68
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Kopenhagen ist die Hauptstadt Dänemarks und liegt auf der Insel Seeland sowie auf der Insel Amager.",
+    "fun_fact": "In Kopenhagen gibt es mehr Fahrräder als Menschen – und mehr Fahrräder als Autos."
+  },
+  {
+    "id": "helsinki",
+    "name": "Helsinki",
+    "land": "Finnland",
+    "land_id": "FI",
+    "kontinent": "Europa",
+    "koordinaten": [
+      24.94,
+      60.17
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Helsinki ist die Hauptstadt Finnlands. Es ist die nördlichste Hauptstadt der EU und liegt am Finnischen Meerbusen.",
+    "fun_fact": "Helsinki hat mehr Saunas als Autos."
+  },
+  {
+    "id": "prag",
+    "name": "Prag",
+    "land": "Tschechien",
+    "land_id": "CZ",
+    "kontinent": "Europa",
+    "koordinaten": [
+      14.42,
+      50.08
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Prag ist die Hauptstadt Tschechiens und liegt an der Moldau. Die Altstadt wurde im Zweiten Weltkrieg kaum zerstört und ist UNESCO-Welterbe.",
+    "fun_fact": "Prag war im Mittelalter eine der größten Städte Europas – Hauptstadt des Heiligen Römischen Reiches."
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "land": "Ungarn",
+    "land_id": "HU",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.04,
+      47.5
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Budapest ist die Hauptstadt Ungarns und entstand aus den Zusammenschluss zweier Städte: Buda und Pest.",
+    "fun_fact": "Budapest entstand 1873 durch die Vereinigung von drei Städten: Buda, Óbuda und Pest."
+  },
+  {
+    "id": "bukarest",
+    "name": "Bukarest",
+    "land": "Rumänien",
+    "land_id": "RO",
+    "kontinent": "Europa",
+    "koordinaten": [
+      26.1,
+      44.44
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Bukarest ist die Hauptstadt Rumäniens. Der Ceaușescu-Palast (heute Parlamentsgebäude) ist das größte Verwaltungsgebäude der Welt.",
+    "fun_fact": "Bukarests Parlamentsgebäude ist das schwerste Gebäude der Welt – es wiegt 4 Milliarden Kilogramm."
+  },
+  {
+    "id": "zagreb",
+    "name": "Zagreb",
+    "land": "Kroatien",
+    "land_id": "HR",
+    "kontinent": "Europa",
+    "koordinaten": [
+      15.98,
+      45.81
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Zagreb ist die Hauptstadt Kroatiens. Die Altstadt liegt auf zwei Hügeln und hat eine lebendige Café-Kultur.",
+    "fun_fact": "Zagreb hat die kürzeste Straßenbahn der Welt – die Zagreb Funicular ist nur 66 Meter lang."
+  },
+  {
+    "id": "kiew",
+    "name": "Kiew",
+    "land": "Ukraine",
+    "land_id": "UA",
+    "kontinent": "Europa",
+    "koordinaten": [
+      30.52,
+      50.45
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Kiew (Kyiv) ist die Hauptstadt der Ukraine und eine der ältesten Städte Osteuropas.",
+    "fun_fact": "Kiew ist eine der ältesten Städte Europas – gegründet im 5. Jahrhundert."
+  },
+  {
+    "id": "rabat",
+    "name": "Rabat",
+    "land": "Marokko",
+    "land_id": "MA",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -6.85,
+      34.02
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Rabat ist die Hauptstadt Marokkos – nicht Casablanca, wie viele denken. Casablanca ist zwar größer, aber nicht die Hauptstadt.",
+    "fun_fact": "Rabat und die gegenüberliegende Stadt Salé bilden zusammen eine der wenigen Zwillingsstädte an einer Flussmündung."
+  },
+  {
+    "id": "abuja",
+    "name": "Abuja",
+    "land": "Nigeria",
+    "land_id": "NG",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      7.49,
+      9.06
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Abuja ist die Hauptstadt Nigerias – nicht Lagos. Abuja wurde 1991 zur Hauptstadt erklärt und ist eine der jüngsten Hauptstädte Afrikas.",
+    "fun_fact": "Abuja wurde erst 1991 zur Hauptstadt – zuvor war Lagos die Hauptstadt Nigerias."
+  },
+  {
+    "id": "nairobi",
+    "name": "Nairobi",
+    "land": "Kenia",
+    "land_id": "KE",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      36.82,
+      -1.29
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Nairobi ist die Hauptstadt Kenias und die größte Stadt Ostafrikas. Es liegt auf einer Höhe von 1.660 Metern.",
+    "fun_fact": "Nairobi ist die einzige Hauptstadt der Welt, in der ein Nationalpark direkt an der Stadtgrenze liegt – mit echten Löwen und Giraffen."
+  },
+  {
+    "id": "addis_abeba",
+    "name": "Addis Abeba",
+    "land": "Äthiopien",
+    "land_id": "ET",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      38.75,
+      9.03
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Addis Abeba ist die Hauptstadt Äthiopiens und der Sitz der Afrikanischen Union. Es ist die höchstgelegene Hauptstadt Afrikas.",
+    "fun_fact": "Addis Abeba bedeutet auf Amharisch 'neue Blume'."
+  },
+  {
+    "id": "riad",
+    "name": "Riad",
+    "land": "Saudi-Arabien",
+    "land_id": "SA",
+    "kontinent": "Asien",
+    "koordinaten": [
+      46.68,
+      24.69
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Riad ist die Hauptstadt Saudi-Arabiens und liegt mitten in der Arabischen Wüste. Es ist eine der am schnellsten wachsenden Städte der Welt.",
+    "fun_fact": "Riad hat keinen einzigen Fluss und kein natürliches Gewässer – das Wasser kommt komplett aus Meerwasserentsalzung."
+  },
+  {
+    "id": "teheran",
+    "name": "Teheran",
+    "land": "Iran",
+    "land_id": "IR",
+    "kontinent": "Asien",
+    "koordinaten": [
+      51.42,
+      35.69
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Teheran ist die Hauptstadt des Iran und mit über 15 Millionen Einwohnern eine der größten Städte der Welt.",
+    "fun_fact": "Teheran liegt am Fuß des Alborz-Gebirges – man kann aus der Stadt heraus den schneebedeckten Damavand-Vulkan sehen."
+  },
+  {
+    "id": "seoul",
+    "name": "Seoul",
+    "land": "Südkorea",
+    "land_id": "KR",
+    "kontinent": "Asien",
+    "koordinaten": [
+      126.98,
+      37.57
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Seoul ist die Hauptstadt Südkoreas und eine der größten Metropolregionen der Welt mit 25 Millionen Einwohnern.",
+    "fun_fact": "Seoul hat das schnellste durchschnittliche Internetgeschwindigkeit weltweit."
+  },
+  {
+    "id": "bangkok",
+    "name": "Bangkok",
+    "land": "Thailand",
+    "land_id": "TH",
+    "kontinent": "Asien",
+    "koordinaten": [
+      100.5,
+      13.75
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Bangkok ist die Hauptstadt Thailands und hat den längsten offiziellen Stadtnamen der Welt.",
+    "fun_fact": "Bangkoks vollständiger offizieller Name hat 168 Buchstaben und ist der längste Ortsname der Welt."
+  },
+  {
+    "id": "jakarta",
+    "name": "Jakarta",
+    "land": "Indonesien",
+    "land_id": "ID",
+    "kontinent": "Asien",
+    "koordinaten": [
+      106.82,
+      -6.21
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Jakarta ist die Hauptstadt Indonesiens und eine der größten Städte der Welt. Die Stadt sinkt und wird durch eine neue Hauptstadt ersetzt.",
+    "fun_fact": "Jakarta sinkt so schnell (bis zu 25 cm pro Jahr), dass Indonesien seine Hauptstadt auf die Insel Borneo verlegt."
+  },
+  {
+    "id": "islamabad",
+    "name": "Islamabad",
+    "land": "Pakistan",
+    "land_id": "PK",
+    "kontinent": "Asien",
+    "koordinaten": [
+      73.06,
+      33.72
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Islamabad ist die Hauptstadt Pakistans – nicht Karachi, wie viele denken. Islamabad wurde in den 1960ern als neue Hauptstadt geplant und gebaut.",
+    "fun_fact": "Islamabad ist eine der grünsten Hauptstädte der Welt – über 60% der Stadtfläche sind Wald und Grünflächen."
+  },
+  {
+    "id": "santiago",
+    "name": "Santiago",
+    "land": "Chile",
+    "land_id": "CL",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -70.65,
+      -33.46
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Santiago ist die Hauptstadt Chiles. Von der Stadt aus sind die schneebedeckten Andengipfel deutlich zu sehen.",
+    "fun_fact": "Santiago liegt so nah an den Anden, dass man von der Stadtmitte aus Skifahren und am selben Tag ans Meer fahren kann."
+  },
+  {
+    "id": "bogota",
+    "name": "Bogotá",
+    "land": "Kolumbien",
+    "land_id": "CO",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -74.07,
+      4.71
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Bogotá ist die Hauptstadt Kolumbiens und liegt auf einer Höhe von 2.640 Metern in den Anden.",
+    "fun_fact": "Bogotá hat das größte Fahrradwegenetz Lateinamerikas – über 550 km Fahrradwege."
+  },
+  {
+    "id": "hanoi",
+    "name": "Hanoi",
+    "land": "Vietnam",
+    "land_id": "VN",
+    "kontinent": "Asien",
+    "koordinaten": [
+      105.85,
+      21.03
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Hanoi ist die Hauptstadt Vietnams. Sie ist eine der ältesten Hauptstädte Asiens mit über 1.000 Jahren Geschichte.",
+    "fun_fact": "In Hanois Altstadt sind die Straßen nach den Waren benannt, die dort verkauft wurden – z.B. 'Seidenstraße' oder 'Silberstraße'."
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington",
+    "land": "Neuseeland",
+    "land_id": "NZ",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      174.78,
+      -41.29
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Wellington ist die Hauptstadt Neuseelands – nicht Auckland, wie viele denken. Es ist die südlichste Hauptstadt der Welt.",
+    "fun_fact": "Wellington ist die windstärkste Hauptstadt der Welt – sie liegt in der 'Roaring Forties' Windzone."
+  },
+  {
+    "id": "lima",
+    "name": "Lima",
+    "land": "Peru",
+    "land_id": "PE",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -77.03,
+      -12.05
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Lima ist die Hauptstadt Perus und liegt direkt am Pazifik. Es ist die größte Stadt der Welt ohne Regen – dank des Humboldtstroms.",
+    "fun_fact": "Lima ist eine der trockensten Hauptstädte der Welt – trotz direkter Lage am Meer regnet es kaum."
+  },
+  {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "land": "Israel",
+    "land_id": "IL",
+    "kontinent": "Asien",
+    "koordinaten": [
+      35.22,
+      31.77
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Jerusalem ist eine der heiligsten Städte der Welt für drei Religionen: Judentum, Christentum und Islam.",
+    "fun_fact": "Jerusalem wurde mehr als 2.000 Mal zerstört und wieder aufgebaut – öfter als jede andere Stadt."
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "land": "Irland",
+    "land_id": "IE",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -6.26,
+      53.33
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Dublin ist die Hauptstadt Irlands. Die Stadt liegt an der Ostküste Irlands an der Mündung des Flusses Liffey.",
+    "fun_fact": "Dublin hat mehr Pubs pro Einwohner als fast jede andere Stadt der Welt – Pub-Kultur ist ein UNESCO-Immaterielles Kulturerbe in Irland."
+  },
+  {
+    "id": "bratislava",
+    "name": "Bratislava",
+    "land": "Slowakei",
+    "land_id": "SK",
+    "kontinent": "Europa",
+    "koordinaten": [
+      17.11,
+      48.15
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Bratislava ist die Hauptstadt der Slowakei und liegt an der Donau, direkt an der Grenze zu Österreich und Ungarn.",
+    "fun_fact": "Bratislava ist die einzige Hauptstadt der Welt, die direkt an zwei Nachbarländern grenzt – Österreich und Ungarn."
+  },
+  {
+    "id": "ljubljana",
+    "name": "Ljubljana",
+    "land": "Slowenien",
+    "land_id": "SI",
+    "kontinent": "Europa",
+    "koordinaten": [
+      14.51,
+      46.05
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Ljubljana ist die Hauptstadt Sloweniens. Die autofreie Altstadt mit dem Burgberg ist eine der lebenswertesten Städte Europas.",
+    "fun_fact": "Ljubljana bedeutet 'die Geliebte' und ist eine der autofreiesten Innenstädte Europas – das Herz der Stadt gehört Fußgängern."
+  },
+  {
+    "id": "belgrad",
+    "name": "Belgrad",
+    "land": "Serbien",
+    "land_id": "RS",
+    "kontinent": "Europa",
+    "koordinaten": [
+      20.46,
+      44.82
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Belgrad ist die Hauptstadt Serbiens und liegt am Zusammenfluss von Donau und Save. Es ist eine der ältesten Städte Europas.",
+    "fun_fact": "Belgrad wurde in seiner Geschichte über 40 Mal zerstört und wieder aufgebaut – eine der meist zerstörten Städte der Welt."
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "land": "Bulgarien",
+    "land_id": "BG",
+    "kontinent": "Europa",
+    "koordinaten": [
+      23.32,
+      42.7
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Sofia ist die Hauptstadt Bulgariens und liegt am Fuß des Vitosha-Gebirges. Die Stadt ist über 7.000 Jahre alt.",
+    "fun_fact": "Sofia liegt auf einer Höhe von 550 Metern am Fuß eines Gebirges – im Winter sieht man von der Stadt aus schneebedeckte Gipfel."
+  },
+  {
+    "id": "algier",
+    "name": "Algier",
+    "land": "Algerien",
+    "land_id": "DZ",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      3.04,
+      36.74
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Algier ist die Hauptstadt Algeriens und liegt am Mittelmeer. Die weiß getünchten Häuser der Kasbah-Altstadt sind UNESCO-Welterbe.",
+    "fun_fact": "Algier wird 'la Blanche' (die Weiße) genannt, weil die alten Häuser der Kasbah mit weißem Kalk gestrichen sind."
+  },
+  {
+    "id": "tunis",
+    "name": "Tunis",
+    "land": "Tunesien",
+    "land_id": "TN",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      10.18,
+      36.82
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Tunis ist die Hauptstadt Tunesiens. In der Nähe der Stadt lagen einst die Ruinen von Karthago, der mächtigen antiken Hafenstadt.",
+    "fun_fact": "Direkt neben Tunis befanden sich die Ruinen von Karthago – einst eine der mächtigsten Städte der Antike, Rivalin Roms."
+  },
+  {
+    "id": "bagdad",
+    "name": "Bagdad",
+    "land": "Irak",
+    "land_id": "IQ",
+    "kontinent": "Asien",
+    "koordinaten": [
+      44.36,
+      33.34
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Bagdad ist die Hauptstadt des Irak. Im Mittelalter war es die größte Stadt der Welt und Zentrum des islamischen Goldenen Zeitalters.",
+    "fun_fact": "Im 8. Jahrhundert war Bagdad die größte Stadt der Welt mit über einer Million Einwohnern – damals das Zentrum von Wissenschaft und Kultur."
+  },
+  {
+    "id": "amman",
+    "name": "Amman",
+    "land": "Jordanien",
+    "land_id": "JO",
+    "kontinent": "Asien",
+    "koordinaten": [
+      35.93,
+      31.95
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Amman ist die Hauptstadt Jordaniens und liegt auf sieben Hügeln. Die moderne Stadt wächst rasant, hat aber eine jahrtausendealte Geschichte.",
+    "fun_fact": "Amman war in der Antike unter dem Namen Philadelphia bekannt – eine von zehn griechischen Städten im Nahen Osten."
+  },
+  {
+    "id": "dhaka",
+    "name": "Dhaka",
+    "land": "Bangladesch",
+    "land_id": "BD",
+    "kontinent": "Asien",
+    "koordinaten": [
+      90.41,
+      23.72
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Dhaka ist die Hauptstadt Bangladeschs und eine der am dichtesten besiedelten Städte der Welt mit über 22 Millionen Menschen.",
+    "fun_fact": "Dhaka ist die Rikscha-Hauptstadt der Welt – über 400.000 Rikschas fahren täglich durch die Stadt."
+  },
+  {
+    "id": "kuala_lumpur",
+    "name": "Kuala Lumpur",
+    "land": "Malaysia",
+    "land_id": "MY",
+    "kontinent": "Asien",
+    "koordinaten": [
+      101.69,
+      3.14
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Kuala Lumpur ist die Hauptstadt Malaysias. Die Petronas Towers dominieren die Skyline und waren jahrelang die höchsten Gebäude der Welt.",
+    "fun_fact": "Die Petronas Towers waren von 1998 bis 2004 das höchste Gebäude der Welt – mit einer Skybridge in 170 Metern Höhe."
+  },
+  {
+    "id": "manila",
+    "name": "Manila",
+    "land": "Philippinen",
+    "land_id": "PH",
+    "kontinent": "Asien",
+    "koordinaten": [
+      120.98,
+      14.6
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Manila ist die Hauptstadt der Philippinen und liegt an der Manila Bay. Die Metropolregion hat über 25 Millionen Einwohner.",
+    "fun_fact": "Manila ist eine der am dichtesten besiedelten Städte der Welt – auf einem Quadratkilometer leben bis zu 111.000 Menschen."
+  },
+  {
+    "id": "colombo",
+    "name": "Colombo",
+    "land": "Sri Lanka",
+    "land_id": "LK",
+    "kontinent": "Asien",
+    "koordinaten": [
+      79.86,
+      6.93
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Colombo ist die Hauptstadt und größte Stadt Sri Lankas. Die Stadt war ein wichtiger Hafen auf der alten Handelsroute zwischen Europa und Asien.",
+    "fun_fact": "Sri Lanka war früher der weltgrößte Zimtproduzent – und Colombo war der wichtigste Umschlagplatz für das begehrte Gewürz."
+  },
+  {
+    "id": "caracas",
+    "name": "Caracas",
+    "land": "Venezuela",
+    "land_id": "VE",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -66.92,
+      10.49
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Caracas ist die Hauptstadt Venezuelas. Der Geburtsort von Simón Bolívar, dem Befreier Südamerikas.",
+    "fun_fact": "Caracas liegt in einem Hochtal auf 900 Metern Höhe, obwohl es nur 10 km vom Karibischen Meer entfernt ist."
+  },
+  {
+    "id": "quito",
+    "name": "Quito",
+    "land": "Ecuador",
+    "land_id": "EC",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -78.52,
+      -0.23
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Quito ist die Hauptstadt Ecuadors und liegt auf dem Äquator in über 2.800 Metern Höhe in den Anden.",
+    "fun_fact": "Quito liegt auf dem Äquator auf 2.850 Metern Höhe – du kannst an einem Tag auf dem Äquator stehen und gleichzeitig Schnee auf Vulkanen sehen."
+  },
+  {
+    "id": "montevideo",
+    "name": "Montevideo",
+    "land": "Uruguay",
+    "land_id": "UY",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -56.12,
+      -34.9
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Montevideo ist die Hauptstadt Uruguays und die südlichste Hauptstadt Südamerikas. Fast die Hälfte der Bevölkerung Uruguays lebt hier.",
+    "fun_fact": "Montevideo wurde mehrfach zur lebenswertesten Stadt Lateinamerikas gewählt – mit besonders hoher Lebensqualität."
+  },
+  {
+    "id": "havanna",
+    "name": "Havanna",
+    "land": "Kuba",
+    "land_id": "CU",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -82.38,
+      23.13
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Havanna ist die Hauptstadt Kubas und liegt an der Nordküste der Insel. Die farbenfrohe Altstadt ist UNESCO-Welterbe.",
+    "fun_fact": "In Havanna fahren noch tausende Autos aus den 1950ern – als die US-Blockade begann, importierte Kuba keine neuen Fahrzeuge mehr."
+  },
+  {
+    "id": "astana",
+    "name": "Astana",
+    "land": "Kasachstan",
+    "land_id": "KZ",
+    "kontinent": "Asien",
+    "koordinaten": [
+      71.45,
+      51.18
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Astana ist die Hauptstadt Kasachstans (früher Nur-Sultan, davor Astana). Sie wurde 1997 von Almaty zur Hauptstadt ernannt.",
+    "fun_fact": "Astana liegt in einer der kältesten Regionen Kasachstans – Winter mit bis zu -40°C sind normal."
+  },
+  {
+    "id": "maputo",
+    "name": "Maputo",
+    "land": "Mosambik",
+    "land_id": "MZ",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      32.59,
+      -25.97
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Maputo ist die Hauptstadt Mosambiks und liegt im Süden des Landes an der Bucht von Maputo.",
+    "fun_fact": "Maputo hat eine der schönsten Uferpromenadenstraßen Afrikas und wird 'die Perle des Indischen Ozeans' genannt."
+  },
+  {
+    "id": "naypyidaw",
+    "name": "Naypyidaw",
+    "land": "Myanmar",
+    "land_id": "MM",
+    "kontinent": "Asien",
+    "koordinaten": [
+      96.13,
+      19.75
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Naypyidaw ist die Hauptstadt Myanmars – eine Geisterstadt, die 2006 mitten im Dschungel als neue Hauptstadt gebaut wurde.",
+    "fun_fact": "Naypyidaw hat eine 20-spurige Autobahn, aber fast keine Autos – sie gilt als eine der seltsamsten Hauptstädte der Welt."
+  },
+  {
+    "id": "sucre",
+    "name": "Sucre",
+    "land": "Bolivien",
+    "land_id": "BO",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -65.26,
+      -19.04
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Sucre ist die Verfassungshauptstadt Boliviens, aber La Paz ist der Regierungssitz. Bolivien ist das einzige Land mit zwei Hauptstädten.",
+    "fun_fact": "Sucre liegt auf 2.750 Metern Höhe – selbst das ist noch nicht die höchste Stadt Boliviens."
+  },
+  {
+    "id": "bischkek",
+    "name": "Bischkek",
+    "land": "Kirgisistan",
+    "land_id": "KG",
+    "kontinent": "Asien",
+    "koordinaten": [
+      74.59,
+      42.87
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Bischkek ist die Hauptstadt Kirgisistans. Sie liegt in einem Tal am Fuß des Tianshan-Gebirges.",
+    "fun_fact": "Der Name 'Bischkek' kommt vom kirgisischen Wort für ein Gerät zum Rühren von Stutenmilch."
+  },
+  {
+    "id": "reykjavik",
+    "name": "Reykjavik",
+    "land": "Island",
+    "land_id": "IS",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -21.94,
+      64.15
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Reykjavik ist die Hauptstadt Islands und die nördlichste Hauptstadt der Welt. Die Stadt wird vollständig mit geothermischer Energie beheizt.",
+    "fun_fact": "Reykjavik liegt so nah am Polarkreis, dass es im Sommer Mitternachtssonne gibt – die Sonne geht kaum unter."
+  },
+  {
+    "id": "ulaanbaatar",
+    "name": "Ulaanbaatar",
+    "land": "Mongolei",
+    "land_id": "MN",
+    "kontinent": "Asien",
+    "koordinaten": [
+      106.91,
+      47.89
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Ulaanbaatar ist die Hauptstadt der Mongolei und die kälteste Hauptstadt der Welt mit einer Jahresdurchschnittstemperatur von -1,3°C.",
+    "fun_fact": "Ulaanbaatar ist die kälteste Hauptstadt der Welt – kälter als selbst Moskau oder Helsinki."
+  },
+  {
+    "id": "taschkent",
+    "name": "Taschkent",
+    "land": "Usbekistan",
+    "land_id": "UZ",
+    "kontinent": "Asien",
+    "koordinaten": [
+      69.27,
+      41.3
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Taschkent ist die Hauptstadt Usbekistans und eine der ältesten Städte Zentralasiens. Es liegt an der alten Seidenstraße.",
+    "fun_fact": "Taschkent war 1966 Schauplatz eines der stärksten Erdbeben Zentralasiens – die gesamte Innenstadt wurde danach neu aufgebaut."
+  },
+  {
+    "id": "khartum",
+    "name": "Khartum",
+    "land": "Sudan",
+    "land_id": "SD",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      32.52,
+      15.55
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Khartum ist die Hauptstadt des Sudan. Hier treffen der Blaue und der Weiße Nil aufeinander und vereinen sich zum Nil.",
+    "fun_fact": "Khartum liegt genau dort, wo der Blaue und Weiße Nil zusammenfließen – man kann die Grenze der zwei Flüsse sehen."
+  },
+  {
+    "id": "luanda",
+    "name": "Luanda",
+    "land": "Angola",
+    "land_id": "AO",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      13.23,
+      -8.84
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Luanda ist die Hauptstadt Angolas. Trotz Ölreichtum ist es eine der teuersten Städte der Welt.",
+    "fun_fact": "Luanda war lange die teuerste Stadt der Welt für Expats – teurer als Zürich oder New York."
+  },
+  {
+    "id": "dodoma",
+    "name": "Dodoma",
+    "land": "Tansania",
+    "land_id": "TZ",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      35.74,
+      -6.18
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Dodoma ist die Hauptstadt Tansanias – nicht Daressalam, wie viele denken. Die Hauptstadtfunktion wurde 1974 nach Dodoma verlegt.",
+    "fun_fact": "Daressalam ist zwar die größte Stadt Tansanias, aber nicht die Hauptstadt – das ist Dodoma."
+  },
+  {
+    "id": "accra",
+    "name": "Accra",
+    "land": "Ghana",
+    "land_id": "GH",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -0.19,
+      5.56
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Accra ist die Hauptstadt Ghanas und eine der am schnellsten wachsenden Städte Westafrikas.",
+    "fun_fact": "In Accra gibt es einen Markt, der nur für Luxussärge bekannt ist – die Ghanaer begraben ihre Toten in kreativen Sargformen."
+  },
+  {
+    "id": "phnom_penh",
+    "name": "Phnom Penh",
+    "land": "Kambodscha",
+    "land_id": "KH",
+    "kontinent": "Asien",
+    "koordinaten": [
+      104.92,
+      11.57
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Phnom Penh ist die Hauptstadt Kambodschas. Sie liegt am Zusammenfluss des Mekong und des Tonle-Sap-Flusses.",
+    "fun_fact": "Phnom Penh wurde im 14. Jahrhundert von einer Witwe namens Daun Penh gegründet – der Stadt ist nach ihr benannt."
+  },
+  {
+    "id": "kathmandu",
+    "name": "Kathmandu",
+    "land": "Nepal",
+    "land_id": "NP",
+    "kontinent": "Asien",
+    "koordinaten": [
+      85.32,
+      27.72
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Kathmandu ist die Hauptstadt Nepals und liegt in einem Hochtal auf 1.400 Metern Höhe, umgeben von dem Himalaya.",
+    "fun_fact": "Kathmandu hat sieben UNESCO-Welterbestätten in und um die Stadt – mehr als viele ganze Länder."
+  },
+  {
+    "id": "paramaribo",
+    "name": "Paramaribo",
+    "land": "Suriname",
+    "land_id": "SR",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -55.17,
+      5.85
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Paramaribo ist die Hauptstadt Surinames. Es ist die kleinste Hauptstadt Südamerikas.",
+    "fun_fact": "Paramaribo hat eine einzigartige Mischung aus holländischer Kolonialarchitektur mitten im tropischen Regenwald."
+  },
+  {
+    "id": "antananarivo",
+    "name": "Antananarivo",
+    "land": "Madagaskar",
+    "land_id": "MG",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      47.52,
+      -18.91
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Antananarivo ist die Hauptstadt Madagaskars und liegt auf einem Hochplateau in der Mitte der Insel.",
+    "fun_fact": "Antananarivo bedeutet 'Stadt der tausend Krieger' auf Malagasy."
+  },
+  {
+    "id": "tirana",
+    "name": "Tirana",
+    "land": "Albanien",
+    "land_id": "AL",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.82,
+      41.33
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Tirana ist die Hauptstadt Albaniens. In den letzten Jahren wurde die Innenstadt mit bunten Fassaden bemalt und modernisiert.",
+    "fun_fact": "Tirana ist bekannt für seine bunten Gebäude – der Bürgermeister ließ alle grauen Fassaden der Kommunismus-Ära in leuchtende Farben streichen."
+  },
+  {
+    "id": "tallinn",
+    "name": "Tallinn",
+    "land": "Estland",
+    "land_id": "EE",
+    "kontinent": "Europa",
+    "koordinaten": [
+      24.75,
+      59.44
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Tallinn ist die Hauptstadt Estlands und liegt an der Ostseeküste. Die mittelalterliche Altstadt ist eines der am besten erhaltenen Stadtzentren Europas.",
+    "fun_fact": "Tallinn hat eine der besterhaltenen mittelalterlichen Altstädte Europas – und gleichzeitig das schnellste öffentliche WLAN der Welt."
+  },
+  {
+    "id": "riga",
+    "name": "Riga",
+    "land": "Lettland",
+    "land_id": "LV",
+    "kontinent": "Europa",
+    "koordinaten": [
+      24.11,
+      56.95
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Riga ist die Hauptstadt Lettlands und die größte Stadt des Baltikums. Das Stadtzentrum hat die dichteste Art-Nouveau-Architektur der Welt.",
+    "fun_fact": "Rund ein Drittel aller Gebäude in Rigas Innenstadt sind im Jugendstil gebaut – mehr als in jeder anderen Stadt der Welt."
+  },
+  {
+    "id": "vilnius",
+    "name": "Vilnius",
+    "land": "Litauen",
+    "land_id": "LT",
+    "kontinent": "Europa",
+    "koordinaten": [
+      25.28,
+      54.69
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Vilnius ist die Hauptstadt Litauens und hat eine der größten mittelalterlichen Altstädte Osteuropas.",
+    "fun_fact": "Das geografische Zentrum Europas liegt nur 26 km von Vilnius entfernt – die Litauer haben dort eine Stele aufgestellt."
+  },
+  {
+    "id": "yamoussoukro",
+    "name": "Yamoussoukro",
+    "land": "Elfenbeinküste",
+    "land_id": "CI",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -5.28,
+      6.82
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Yamoussoukro ist die offizielle Hauptstadt der Elfenbeinküste, obwohl Abidjan die größte Stadt und wirtschaftliche Metropole ist.",
+    "fun_fact": "In Yamoussoukro steht die größte Kirche der Welt – die Basilika Notre-Dame de la Paix, noch größer als der Petersdom in Rom."
+  },
+  {
+    "id": "yaounde",
+    "name": "Yaoundé",
+    "land": "Kamerun",
+    "land_id": "CM",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      11.52,
+      3.87
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Yaoundé ist die Hauptstadt Kameruns – nicht Douala, die größere Handelsstadt. Yaoundé liegt auf sieben Hügeln.",
+    "fun_fact": "Yaoundé liegt auf sieben Hügeln – genau wie Rom und Lissabon. Die Stadt hat ein ungewöhnlich kühles Klima für ein äquatornahes Land."
+  },
+  {
+    "id": "kinshasa",
+    "name": "Kinshasa",
+    "land": "DR Kongo",
+    "land_id": "CD",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      15.32,
+      -4.32
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Kinshasa ist die Hauptstadt der DR Kongo und liegt am Kongo-Fluss, direkt gegenüber der Stadt Brazzaville (Hauptstadt des Kongo).",
+    "fun_fact": "Kinshasa und Brazzaville sind die einzigen zwei Hauptstädte der Welt, die sich direkt gegenüberliegen – getrennt nur durch einen Fluss."
+  },
+  {
+    "id": "lusaka",
+    "name": "Lusaka",
+    "land": "Sambia",
+    "land_id": "ZM",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      28.29,
+      -15.42
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Lusaka ist die Hauptstadt Sambias und liegt auf einem Hochplateau in Südafrika. Sie ist eine der am schnellsten wachsenden Städte Afrikas.",
+    "fun_fact": "Lusaka liegt auf 1.300 Metern Höhe – was dem tropisch gelegenen Land ein angenehm gemäßigtes Klima gibt."
+  },
+  {
+    "id": "harare",
+    "name": "Harare",
+    "land": "Simbabwe",
+    "land_id": "ZW",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      31.05,
+      -17.83
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Harare ist die Hauptstadt Simbabwes. Die Stadt liegt auf einem Hochplateau und ist für ihre blühenden Jacaranda-Bäume bekannt.",
+    "fun_fact": "Harare ist berühmt für seine violett blühenden Jacaranda-Bäume, die im Oktober die ganze Stadt in einen lila Teppich verwandeln."
+  },
+  {
+    "id": "dakar",
+    "name": "Dakar",
+    "land": "Senegal",
+    "land_id": "SN",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -17.45,
+      14.69
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Dakar ist die Hauptstadt Senegals und liegt auf der Halbinsel Cap-Vert am westlichsten Punkt Afrikas.",
+    "fun_fact": "Dakar ist der westlichste Punkt des afrikanischen Festlandes – näher an Südamerika als an Nordafrika."
+  },
+  {
+    "id": "kabul",
+    "name": "Kabul",
+    "land": "Afghanistan",
+    "land_id": "AF",
+    "kontinent": "Asien",
+    "koordinaten": [
+      69.18,
+      34.52
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Kabul ist die Hauptstadt Afghanistans und liegt in einem Hochtal auf über 1.800 Metern. Es ist eine der ältesten Städte der Welt.",
+    "fun_fact": "Kabul liegt auf 1.800 Metern Höhe in den Bergen – die Hauptstadt ist umgeben von Gipfeln über 4.000 Metern."
+  },
+  {
+    "id": "damaskus",
+    "name": "Damaskus",
+    "land": "Syrien",
+    "land_id": "SY",
+    "kontinent": "Asien",
+    "koordinaten": [
+      36.3,
+      33.51
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Damaskus ist die Hauptstadt Syriens und gilt als eine der ältesten kontinuierlich bewohnten Städte der Welt.",
+    "fun_fact": "Damaskus ist seit über 10.000 Jahren bewohnt – damit eine der ältesten Städte der Menschheitsgeschichte."
+  },
+  {
+    "id": "asuncion",
+    "name": "Asunción",
+    "land": "Paraguay",
+    "land_id": "PY",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -57.66,
+      -25.29
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Asunción ist die Hauptstadt Paraguays. Es ist eine der ältesten Städte Südamerikas, gegründet 1537 von spanischen Conquistadores.",
+    "fun_fact": "Asunción ist so alt, dass es 'Mutter der Städte' genannt wird – von hier aus wurden viele andere Städte Südamerikas gegründet."
+  },
+  {
+    "id": "guatemala_stadt",
+    "name": "Guatemala-Stadt",
+    "land": "Guatemala",
+    "land_id": "GT",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -90.52,
+      14.64
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Guatemala-Stadt ist die Hauptstadt Guatemalas und die größte Stadt Mittelamerikas.",
+    "fun_fact": "Guatemala-Stadt liegt umgeben von aktiven Vulkanen – vom Stadtzentrum aus kann man mindestens drei Vulkane sehen."
+  },
+  {
+    "id": "tegucigalpa",
+    "name": "Tegucigalpa",
+    "land": "Honduras",
+    "land_id": "HN",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -87.21,
+      14.1
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Tegucigalpa ist die Hauptstadt von Honduras. Zusammen mit der Nachbarstadt Comayagüela bildet sie die Doppelstadt.",
+    "fun_fact": "Tegucigalpa ist eine der wenigen Hauptstädte der Welt, die keinen internationalen Flughafen in Stadtnähe hatten – der alte Flughafen lag mitten in der Stadt."
+  },
+  {
+    "id": "port_moresby",
+    "name": "Port Moresby",
+    "land": "Papua-Neuguinea",
+    "land_id": "PG",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      147.19,
+      -9.45
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Port Moresby ist die Hauptstadt Papua-Neuguineas und liegt an der Südküste der Insel Neuguinea.",
+    "fun_fact": "Port Moresby liegt in einem der artenreichsten Länder der Welt – Papua-Neuguinea hat mehr Vogelarten als fast jedes andere Land."
+  },
+  {
+    "id": "suva",
+    "name": "Suva",
+    "land": "Fidschi",
+    "land_id": "FJ",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      178.44,
+      -18.14
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Suva ist die Hauptstadt von Fidschi und liegt auf der Insel Viti Levu. Es ist die größte Stadt im Südpazifik (nach Australien und Neuseeland).",
+    "fun_fact": "Fidschi liegt so nah an der Datumsgrenze, dass Teile des Landes auf verschiedenen 'Tagen' liegen – aber alle Fidschianischen Inseln nutzen dieselbe Zeitzone."
+  },
+  {
+    "id": "abu_dhabi",
+    "name": "Abu Dhabi",
+    "land": "Vereinigte Arabische Emirate",
+    "land_id": "AE",
+    "kontinent": "Asien",
+    "koordinaten": [
+      54.37,
+      24.47
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Abu Dhabi ist die Hauptstadt der Vereinigten Arabischen Emirate – nicht Dubai, das zwar bekannter, aber nicht die Hauptstadt ist.",
+    "fun_fact": "Abu Dhabi besitzt etwa 9 % der weltweiten Ölreserven – eine der höchsten Pro-Kopf-Ölreserven der Welt."
+  },
+  {
+    "id": "tiflis",
+    "name": "Tiflis",
+    "land": "Georgien",
+    "land_id": "GE",
+    "kontinent": "Asien",
+    "koordinaten": [
+      44.8,
+      41.69
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Tiflis (georgisch: Tbilisi) ist die Hauptstadt Georgiens und liegt am Fluss Kura zwischen Europa und Asien.",
+    "fun_fact": "Der Name 'Tiflis' stammt vom georgischen Wort für 'warm' – die Stadt hat natürliche Schwefelquellen, die seit der Antike genutzt werden."
+  },
+  {
+    "id": "beirut",
+    "name": "Beirut",
+    "land": "Libanon",
+    "land_id": "LB",
+    "kontinent": "Asien",
+    "koordinaten": [
+      35.5,
+      33.89
+    ],
+    "schwierigkeit": "mittel",
+    "info": "Beirut ist die Hauptstadt des Libanon und liegt am östlichen Mittelmeer. Die Stadt galt einst als 'Paris des Nahen Ostens'.",
+    "fun_fact": "Beirut ist eine der ältesten Städte der Welt – sie wurde vor über 5.000 Jahren gegründet und war ein wichtiges Handelszentrum der Phönizier."
+  },
+  {
+    "id": "sarajevo",
+    "name": "Sarajevo",
+    "land": "Bosnien und Herzegowina",
+    "land_id": "BA",
+    "kontinent": "Europa",
+    "koordinaten": [
+      18.41,
+      43.85
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Sarajevo ist die Hauptstadt Bosnien und Herzegowinas. Hier begann 1914 mit dem Attentat auf Franz Ferdinand der Erste Weltkrieg.",
+    "fun_fact": "Sarajevo war die erste Stadt Europas mit einer elektrischen Straßenbahn – noch vor Wien und Berlin, im Jahr 1885."
+  },
+  {
+    "id": "podgorica",
+    "name": "Podgorica",
+    "land": "Montenegro",
+    "land_id": "ME",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.26,
+      42.44
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Podgorica ist die Hauptstadt Montenegros. Das Land Montenegro bedeutet wörtlich 'Schwarzer Berg' (monte negro auf Italienisch).",
+    "fun_fact": "Montenegro war der erste europäische Staat, der den Euro einführte, ohne Mitglied der Eurozone zu sein – einfach so, ohne offizielle Genehmigung."
+  },
+  {
+    "id": "skopje",
+    "name": "Skopje",
+    "land": "Nordmazedonien",
+    "land_id": "MK",
+    "kontinent": "Europa",
+    "koordinaten": [
+      21.43,
+      41.99
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Skopje ist die Hauptstadt Nordmazedoniens. Es ist Geburtsort von Mutter Teresa, die 1910 hier als Agnes Gonxha Bojaxhiu geboren wurde.",
+    "fun_fact": "Skopje wurde 1963 durch ein massives Erdbeben fast vollständig zerstört – 80 % der Gebäude wurden beschädigt oder zerstört."
+  },
+  {
+    "id": "chisinau",
+    "name": "Chișinău",
+    "land": "Moldova",
+    "land_id": "MD",
+    "kontinent": "Europa",
+    "koordinaten": [
+      28.86,
+      47.0
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Chișinău ist die Hauptstadt Moldovas, eines kleinen Binnenstaates zwischen Rumänien und der Ukraine.",
+    "fun_fact": "Moldova ist das ärmste Land Europas nach BIP pro Kopf – aber auch weltbekannt für seinen Wein, der einen großen Teil der Exporte ausmacht."
+  },
+  {
+    "id": "baku",
+    "name": "Baku",
+    "land": "Aserbaidschan",
+    "land_id": "AZ",
+    "kontinent": "Asien",
+    "koordinaten": [
+      49.87,
+      40.41
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Baku ist die Hauptstadt Aserbaidschans und liegt am Kaspischen Meer. Es ist die tiefstgelegene Hauptstadt der Welt.",
+    "fun_fact": "Baku liegt 28 Meter unter dem Meeresspiegel – damit ist es die tiefstgelegene Hauptstadt der Welt."
+  },
+  {
+    "id": "maskat",
+    "name": "Maskat",
+    "land": "Oman",
+    "land_id": "OM",
+    "kontinent": "Asien",
+    "koordinaten": [
+      58.59,
+      23.61
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Maskat (Muscat) ist die Hauptstadt Omans und liegt an der Küste des Arabischen Meers. Oman ist eines der stabilsten Länder der Golfregion.",
+    "fun_fact": "Oman war das erste Land der arabischen Halbinsel, das offizielle Beziehungen mit Europa aufnahm – schon im 16. Jahrhundert mit Portugal."
+  },
+  {
+    "id": "tripolis",
+    "name": "Tripolis",
+    "land": "Libyen",
+    "land_id": "LY",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      13.19,
+      32.9
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Tripolis ist die Hauptstadt Libyens und liegt an der Mittelmeerküste. Die Stadt wurde vor über 2.700 Jahren von Phöniziern gegründet.",
+    "fun_fact": "Libyen besitzt die größten Ölreserven Afrikas – und doch ist ein Großteil des Landes menschenleere Sahara."
+  },
+  {
+    "id": "ndjamena",
+    "name": "N'Djamena",
+    "land": "Tschad",
+    "land_id": "TD",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      15.05,
+      12.11
+    ],
+    "schwierigkeit": "schwer",
+    "info": "N'Djamena ist die Hauptstadt des Tschad und liegt an der Mündung des Flusses Chari in den Tschadsee.",
+    "fun_fact": "Der Tschadsee, nach dem das Land benannt ist, hat sich seit den 1960er Jahren um über 90 % verkleinert – eines der deutlichsten Zeichen des Klimawandels in Afrika."
+  },
+  {
+    "id": "bamako",
+    "name": "Bamako",
+    "land": "Mali",
+    "land_id": "ML",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -8.0,
+      12.65
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Bamako ist die Hauptstadt Malis und liegt am Niger-Fluss. Die Stadt wächst so schnell, dass sie bald zu den 10 größten Städten der Welt gehören könnte.",
+    "fun_fact": "Bamako ist eine der am schnellsten wachsenden Städte der Welt – die Einwohnerzahl hat sich in den letzten 30 Jahren etwa verzehnfacht."
+  },
+  {
+    "id": "kigali",
+    "name": "Kigali",
+    "land": "Ruanda",
+    "land_id": "RW",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      30.06,
+      -1.94
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Kigali ist die Hauptstadt Ruandas und gilt als eine der saubersten und sichersten Städte Afrikas.",
+    "fun_fact": "Plastiktüten sind in Ruanda verboten – seit 2008. Kigali ist dadurch eine der saubersten Städte Afrikas geworden."
+  },
+  {
+    "id": "ouagadougou",
+    "name": "Ouagadougou",
+    "land": "Burkina Faso",
+    "land_id": "BF",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -1.53,
+      12.37
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Ouagadougou ist die Hauptstadt Burkina Fasos. Der Name ist Mooré und bedeutet ungefähr 'Du bist ehrenwert bei uns zuhause'.",
+    "fun_fact": "Ouagadougou hat den längsten Hauptstadtnamen unter den meistgespielten Geografie-Quizspielen der Welt – 12 Buchstaben."
+  },
+  {
+    "id": "kampala",
+    "name": "Kampala",
+    "land": "Uganda",
+    "land_id": "UG",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      32.58,
+      0.32
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Kampala ist die Hauptstadt Ugandas und liegt auf sieben Hügeln nahe dem Viktoriasee. Uganda nennt sich 'Perle Afrikas'.",
+    "fun_fact": "Uganda beherbergt die Hälfte aller noch lebenden Berggorillas der Welt – eine der letzten großen Gorilla-Populationen."
+  },
+  {
+    "id": "asgabat",
+    "name": "Aşgabat",
+    "land": "Turkmenistan",
+    "land_id": "TM",
+    "kontinent": "Asien",
+    "koordinaten": [
+      58.38,
+      37.95
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Aşgabat ist die Hauptstadt Turkmenistans und liegt in einer Wüste nahe der iranischen Grenze. Die Stadt ist bekannt für ihre weißen Marmor-Gebäude.",
+    "fun_fact": "Aşgabat hält den Guinness-Weltrekord für die höchste Dichte an weißen Marmor-Gebäuden – der Diktator ließ die gesamte Innenstadt damit verkleiden."
+  },
+  {
+    "id": "duschanbe",
+    "name": "Duschanbe",
+    "land": "Tadschikistan",
+    "land_id": "TJ",
+    "kontinent": "Asien",
+    "koordinaten": [
+      68.78,
+      38.56
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Duschanbe ist die Hauptstadt Tadschikistans. Der Name bedeutet auf Tadschikisch 'Montag' – weil an diesem Tag ein bekannter Markt stattfand.",
+    "fun_fact": "Tadschikistan ist das gebirgigste Land Zentralasiens – 93 % des Landes sind Gebirge, und der höchste Gipfel misst 7.495 Meter."
+  },
+  {
+    "id": "managua",
+    "name": "Managua",
+    "land": "Nicaragua",
+    "land_id": "NI",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -86.29,
+      12.14
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Managua ist die Hauptstadt Nicaraguas und liegt am Managua-See. Die Stadt wurde durch Erdbeben und politische Unruhen mehrfach zerstört.",
+    "fun_fact": "Managua hat kein richtiges Stadtzentrum – nach dem Erdbeben 1972 wurde die Innenstadt nie wieder aufgebaut, die Stadt blieb dezentral."
+  },
+  {
+    "id": "santo_domingo",
+    "name": "Santo Domingo",
+    "land": "Dominikanische Republik",
+    "land_id": "DO",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -69.9,
+      18.48
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Santo Domingo ist die Hauptstadt der Dominikanischen Republik und die älteste dauerhaft bewohnte europäische Stadt in Amerika, gegründet 1496.",
+    "fun_fact": "Santo Domingo hat die älteste Universität der Westlichen Hemisphäre – die Universidad Autónoma de Santo Domingo, gegründet 1538."
+  },
+  {
+    "id": "georgetown",
+    "name": "Georgetown",
+    "land": "Guyana",
+    "land_id": "GY",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -58.16,
+      6.8
+    ],
+    "schwierigkeit": "schwer",
+    "info": "Georgetown ist die Hauptstadt Guyanas – dem einzigen englischsprachigen Land Südamerikas. Die Stadt liegt knapp unter dem Meeresspiegel.",
+    "fun_fact": "Georgetown liegt bis zu 1,5 Meter unter dem Meeresspiegel – das gesamte Küstengebiet wird durch ein System aus Deichen und Pumpstationen trockengehalten."
+  }
+]

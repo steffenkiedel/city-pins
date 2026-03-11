@@ -1,0 +1,2422 @@
+[
+  {
+    "id": "DE",
+    "name": "Deutschland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      10.45,
+      51.16
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇩🇪",
+    "einwohner": "84 Mio.",
+    "nachbarlaender": [
+      "Frankreich",
+      "Polen",
+      "Tschechien",
+      "Österreich",
+      "Schweiz",
+      "Niederlande",
+      "Belgien",
+      "Luxemburg",
+      "Dänemark"
+    ],
+    "info": "Deutschland ist ein Land in Mitteleuropa mit rund 84 Millionen Einwohnern. Es grenzt an 9 Länder und hat die größte Wirtschaft Europas.",
+    "fun_fact": "Deutschland hat mehr als 20.000 Schlösser und Burgruinen."
+  },
+  {
+    "id": "FR",
+    "name": "Frankreich",
+    "kontinent": "Europa",
+    "koordinaten": [
+      2.35,
+      46.23
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇫🇷",
+    "einwohner": "68 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Spanien",
+      "Italien",
+      "Schweiz",
+      "Belgien",
+      "Luxemburg",
+      "Andorra",
+      "Monaco"
+    ],
+    "info": "Frankreich ist das flächenmäßig größte Land Westeuropas. Die Hauptstadt Paris ist eine der meistbesuchten Städte der Welt.",
+    "fun_fact": "Frankreich ist das meistbesuchte Land der Welt – über 90 Millionen Touristen pro Jahr."
+  },
+  {
+    "id": "GB",
+    "name": "Vereinigtes Königreich",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -3.44,
+      55.38
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇬🇧",
+    "einwohner": "67 Mio.",
+    "nachbarlaender": [
+      "Irland"
+    ],
+    "info": "Das Vereinigte Königreich liegt auf Inseln vor der Nordwestküste Europas. Es besteht aus England, Schottland, Wales und Nordirland.",
+    "fun_fact": "In Großbritannien fahren die Autos auf der linken Straßenseite."
+  },
+  {
+    "id": "IT",
+    "name": "Italien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      12.57,
+      41.87
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇮🇹",
+    "einwohner": "60 Mio.",
+    "nachbarlaender": [
+      "Frankreich",
+      "Schweiz",
+      "Österreich",
+      "Slowenien",
+      "San Marino",
+      "Vatikan"
+    ],
+    "info": "Italien liegt auf einer stiefelförmigen Halbinsel im Mittelmeer. Es ist bekannt für seine Geschichte, Kunst und Küche.",
+    "fun_fact": "In Italien gibt es mehr UNESCO-Welterbestätten als in jedem anderen Land der Welt."
+  },
+  {
+    "id": "ES",
+    "name": "Spanien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -3.75,
+      40.46
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇪🇸",
+    "einwohner": "47 Mio.",
+    "nachbarlaender": [
+      "Frankreich",
+      "Portugal",
+      "Andorra",
+      "Marokko"
+    ],
+    "info": "Spanien liegt auf der Iberischen Halbinsel im Südwesten Europas. Es ist das zweitgrößte Land der EU.",
+    "fun_fact": "Spanien hat zwei Städte auf dem afrikanischen Kontinent: Ceuta und Melilla."
+  },
+  {
+    "id": "PT",
+    "name": "Portugal",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -8.22,
+      39.4
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇵🇹",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Spanien"
+    ],
+    "info": "Portugal liegt ganz im Westen Europas. Lissabon ist die westlichste Hauptstadt des europäischen Festlandes.",
+    "fun_fact": "Portugal ist das älteste Land Europas mit denselben Grenzen seit 1139."
+  },
+  {
+    "id": "NL",
+    "name": "Niederlande",
+    "kontinent": "Europa",
+    "koordinaten": [
+      5.29,
+      52.13
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇳🇱",
+    "einwohner": "17 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Belgien"
+    ],
+    "info": "Die Niederlande liegen an der Nordseeküste. Ein Drittel des Landes liegt unter dem Meeresspiegel.",
+    "fun_fact": "In den Niederlanden gibt es mehr Fahrräder als Einwohner."
+  },
+  {
+    "id": "BE",
+    "name": "Belgien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      4.47,
+      50.5
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇧🇪",
+    "einwohner": "11 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Frankreich",
+      "Niederlande",
+      "Luxemburg"
+    ],
+    "info": "Belgien liegt im Herzen Westeuropas. Brüssel ist auch der Sitz der EU und der NATO.",
+    "fun_fact": "Belgien hat die komplizierteste Regierung der Welt – mit 6 verschiedenen Regierungen."
+  },
+  {
+    "id": "AT",
+    "name": "Österreich",
+    "kontinent": "Europa",
+    "koordinaten": [
+      14.55,
+      47.52
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇦🇹",
+    "einwohner": "9 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Schweiz",
+      "Tschechien",
+      "Slowakei",
+      "Ungarn",
+      "Slowenien",
+      "Italien",
+      "Liechtenstein"
+    ],
+    "info": "Österreich ist ein kleines Binnenland im Herzen Europas, das vor allem für seine Alpen bekannt ist.",
+    "fun_fact": "Österreich hat keinen Zugang zum Meer, aber das Wort 'Austria' kommt vom lateinischen 'orientalis' – also Osten."
+  },
+  {
+    "id": "CH",
+    "name": "Schweiz",
+    "kontinent": "Europa",
+    "koordinaten": [
+      8.23,
+      46.82
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇨🇭",
+    "einwohner": "8,7 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Frankreich",
+      "Italien",
+      "Österreich",
+      "Liechtenstein"
+    ],
+    "info": "Die Schweiz ist ein kleines Binnenland in den Alpen mit vier Amtssprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.",
+    "fun_fact": "Die Schweiz hat eine quadratische Flagge – eine der wenigen Länder der Welt mit dieser Form."
+  },
+  {
+    "id": "PL",
+    "name": "Polen",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.15,
+      51.92
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇵🇱",
+    "einwohner": "38 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Tschechien",
+      "Slowakei",
+      "Ukraine",
+      "Belarus",
+      "Russland",
+      "Litauen"
+    ],
+    "info": "Polen ist das siebtgrößte Land Europas und liegt zwischen Deutschland und Russland.",
+    "fun_fact": "In Polen gibt es mehr als 1.000 Seen – fast so viele wie in Finnland."
+  },
+  {
+    "id": "US",
+    "name": "USA",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -95.71,
+      37.09
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇺🇸",
+    "einwohner": "335 Mio.",
+    "nachbarlaender": [
+      "Kanada",
+      "Mexiko"
+    ],
+    "info": "Die USA sind der drittgrößte Staat der Welt nach Fläche und Bevölkerung. Sie bestehen aus 50 Bundesstaaten.",
+    "fun_fact": "Die USA haben 50 Sterne auf ihrer Flagge – einen für jeden Bundesstaat."
+  },
+  {
+    "id": "CA",
+    "name": "Kanada",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -96.8,
+      60.0
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇨🇦",
+    "einwohner": "38 Mio.",
+    "nachbarlaender": [
+      "USA"
+    ],
+    "info": "Kanada ist das zweitgrößte Land der Welt. Es hat die längste Küstenlinie aller Länder.",
+    "fun_fact": "Kanada hat mehr Seen als der Rest der Welt zusammen."
+  },
+  {
+    "id": "MX",
+    "name": "Mexiko",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -102.55,
+      23.63
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇲🇽",
+    "einwohner": "127 Mio.",
+    "nachbarlaender": [
+      "USA",
+      "Guatemala",
+      "Belize"
+    ],
+    "info": "Mexiko liegt in Mittelamerika und ist das drittgrößte Land Lateinamerikas. Es ist bekannt für seine alten Maya- und Aztekenstätten.",
+    "fun_fact": "Mexiko ist der größte Produzent von Avocados weltweit."
+  },
+  {
+    "id": "BR",
+    "name": "Brasilien",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -51.93,
+      -14.24
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇧🇷",
+    "einwohner": "215 Mio.",
+    "nachbarlaender": [
+      "Argentinien",
+      "Uruguay",
+      "Paraguay",
+      "Bolivien",
+      "Peru",
+      "Kolumbien",
+      "Venezuela",
+      "Guyana",
+      "Suriname",
+      "Frankreich"
+    ],
+    "info": "Brasilien ist das größte Land Südamerikas und das fünftgrößte der Welt. Der Amazonas-Regenwald bedeckt einen Großteil des Landes.",
+    "fun_fact": "Brasilien hat 5 Mal die Fußball-Weltmeisterschaft gewonnen – mehr als jedes andere Land."
+  },
+  {
+    "id": "AR",
+    "name": "Argentinien",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -63.62,
+      -38.42
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇦🇷",
+    "einwohner": "45 Mio.",
+    "nachbarlaender": [
+      "Chile",
+      "Bolivien",
+      "Paraguay",
+      "Brasilien",
+      "Uruguay"
+    ],
+    "info": "Argentinien ist das zweitgrößte Land Südamerikas. Es reicht von den Tropen im Norden bis zur Antarktis im Süden.",
+    "fun_fact": "Argentinien ist die Heimat des Tango – einem der bekanntesten Tänze der Welt."
+  },
+  {
+    "id": "CN",
+    "name": "China",
+    "kontinent": "Asien",
+    "koordinaten": [
+      104.2,
+      35.86
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇨🇳",
+    "einwohner": "1,4 Mrd.",
+    "nachbarlaender": [
+      "Russland",
+      "Mongolei",
+      "Kasachstan",
+      "Indien",
+      "Vietnam",
+      "Myanmar",
+      "Pakistan",
+      "Nepal",
+      "Bhutan",
+      "Laos",
+      "Nordkorea",
+      "Kirgisistan",
+      "Tadschikistan",
+      "Afghanistan"
+    ],
+    "info": "China ist mit 1,4 Milliarden Einwohnern das bevölkerungsreichste Land der Welt und flächenmäßig das viertgrößte.",
+    "fun_fact": "Die Chinesische Mauer ist über 21.000 Kilometer lang – sie würde von Deutschland bis nach Australien reichen."
+  },
+  {
+    "id": "JP",
+    "name": "Japan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      138.25,
+      36.2
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇯🇵",
+    "einwohner": "125 Mio.",
+    "nachbarlaender": [],
+    "info": "Japan ist ein Inselstaat im Pazifischen Ozean, der aus über 6.800 Inseln besteht. Die bekannteste ist Honshū.",
+    "fun_fact": "Japan hat über 6.800 Inseln, aber nur etwa 430 davon sind bewohnt."
+  },
+  {
+    "id": "IN",
+    "name": "Indien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      78.96,
+      20.59
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇮🇳",
+    "einwohner": "1,44 Mrd.",
+    "nachbarlaender": [
+      "Pakistan",
+      "China",
+      "Nepal",
+      "Bhutan",
+      "Bangladesh",
+      "Myanmar",
+      "Sri Lanka"
+    ],
+    "info": "Indien ist das bevölkerungsreichste Land der Welt (seit 2023) und liegt auf der Indischen Halbinsel in Südasien.",
+    "fun_fact": "Indien hat die meisten vegetarischen Menschen weltweit – über 400 Millionen."
+  },
+  {
+    "id": "RU",
+    "name": "Russland",
+    "kontinent": "Europa/Asien",
+    "koordinaten": [
+      105.32,
+      61.52
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇷🇺",
+    "einwohner": "144 Mio.",
+    "nachbarlaender": [
+      "Norwegen",
+      "Finnland",
+      "Estland",
+      "Lettland",
+      "Litauen",
+      "Polen",
+      "Belarus",
+      "Ukraine",
+      "Georgien",
+      "Aserbaidschan",
+      "Kasachstan",
+      "China",
+      "Mongolei",
+      "Nordkorea"
+    ],
+    "info": "Russland ist das größte Land der Welt und erstreckt sich über 11 Zeitzonen – von Europa bis zum Pazifik.",
+    "fun_fact": "Russland ist so groß, dass es größer als der gesamte Pluto ist."
+  },
+  {
+    "id": "AU",
+    "name": "Australien",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      133.78,
+      -25.27
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇦🇺",
+    "einwohner": "26 Mio.",
+    "nachbarlaender": [
+      "Neuseeland",
+      "Papua-Neuguinea"
+    ],
+    "info": "Australien ist gleichzeitig ein Land, ein Kontinent und eine Insel. Es liegt auf der Südhalbkugel.",
+    "fun_fact": "In Australien leben mehr Kängurus als Menschen."
+  },
+  {
+    "id": "ZA",
+    "name": "Südafrika",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      22.94,
+      -30.56
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇿🇦",
+    "einwohner": "60 Mio.",
+    "nachbarlaender": [
+      "Namibia",
+      "Botswana",
+      "Simbabwe",
+      "Mozambique",
+      "Eswatini",
+      "Lesotho"
+    ],
+    "info": "Südafrika liegt an der Südspitze Afrikas und grenzt an zwei Ozeane: den Atlantik und den Indischen Ozean.",
+    "fun_fact": "Südafrika ist das einzige Land der Welt mit drei Hauptstädten: Pretoria, Kapstadt und Bloemfontein."
+  },
+  {
+    "id": "EG",
+    "name": "Ägypten",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      30.8,
+      26.82
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇪🇬",
+    "einwohner": "104 Mio.",
+    "nachbarlaender": [
+      "Sudan",
+      "Libyen",
+      "Israel",
+      "Gaza"
+    ],
+    "info": "Ägypten liegt im Nordosten Afrikas und ist für seine Pyramiden und den Nil bekannt. Es verbindet Afrika mit Asien.",
+    "fun_fact": "Die Ägyptischen Pyramiden wurden so präzise gebaut, dass sie auf die Himmelsrichtungen ausgerichtet sind."
+  },
+  {
+    "id": "TR",
+    "name": "Türkei",
+    "kontinent": "Europa/Asien",
+    "koordinaten": [
+      35.24,
+      38.96
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇹🇷",
+    "einwohner": "85 Mio.",
+    "nachbarlaender": [
+      "Griechenland",
+      "Bulgarien",
+      "Georgien",
+      "Armenien",
+      "Aserbaidschan",
+      "Iran",
+      "Irak",
+      "Syrien"
+    ],
+    "info": "Die Türkei liegt auf zwei Kontinenten: Ein kleiner Teil in Europa, der Großteil in Asien. Istanbul ist die einzige Stadt der Welt auf zwei Kontinenten.",
+    "fun_fact": "Die Türkei ist die Heimat von Weihnachtsmann – der historische Nikolaus stammte aus dem heutigen Türkei (Myra, heute Demre)."
+  },
+  {
+    "id": "GR",
+    "name": "Griechenland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      21.82,
+      39.07
+    ],
+    "schwierigkeit": "einfach",
+    "flagge": "🇬🇷",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Albanien",
+      "Nordmazedonien",
+      "Bulgarien",
+      "Türkei"
+    ],
+    "info": "Griechenland liegt im Süden des Balkans und ist für seine antike Geschichte und seine Inseln im Mittelmeer bekannt.",
+    "fun_fact": "Griechenland hat mehr als 2.000 Inseln, aber nur etwa 170 davon sind bewohnt."
+  },
+  {
+    "id": "SE",
+    "name": "Schweden",
+    "kontinent": "Europa",
+    "koordinaten": [
+      18.64,
+      60.13
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇸🇪",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Norwegen",
+      "Finnland"
+    ],
+    "info": "Schweden ist das größte Land Skandinaviens. Im Norden liegt es innerhalb des Polarkreises.",
+    "fun_fact": "IKEA, Spotify, Minecraft und LEGO stammen alle aus Skandinavien – wobei LEGO dänisch ist."
+  },
+  {
+    "id": "NO",
+    "name": "Norwegen",
+    "kontinent": "Europa",
+    "koordinaten": [
+      8.47,
+      60.47
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇳🇴",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "Schweden",
+      "Finnland",
+      "Russland"
+    ],
+    "info": "Norwegen liegt im Nordwesten Skandinaviens und ist bekannt für seine Fjorde und das Nordlicht.",
+    "fun_fact": "Norwegen hat so viel Öl, dass jeder Norweger theoretisch Millionär sein könnte – dank eines staatlichen Staatsfonds."
+  },
+  {
+    "id": "DK",
+    "name": "Dänemark",
+    "kontinent": "Europa",
+    "koordinaten": [
+      9.5,
+      56.26
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇩🇰",
+    "einwohner": "6 Mio.",
+    "nachbarlaender": [
+      "Deutschland"
+    ],
+    "info": "Dänemark liegt auf der Halbinsel Jütland und mehreren Inseln zwischen der Nord- und Ostsee. Es ist Deutschlands nördlicher Nachbar.",
+    "fun_fact": "Dänemark hat eine der ältesten Flaggen der Welt – das Dannebrog wurde angeblich 1219 eingeführt."
+  },
+  {
+    "id": "FI",
+    "name": "Finnland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      25.75,
+      61.92
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇫🇮",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "Schweden",
+      "Norwegen",
+      "Russland"
+    ],
+    "info": "Finnland liegt im Nordosten Europas. Es hat über 180.000 Seen und ein Drittel seines Gebietes liegt nördlich des Polarkreises.",
+    "fun_fact": "Finnland hat mehr als 2 Millionen Saunas – für 5 Millionen Einwohner."
+  },
+  {
+    "id": "CZ",
+    "name": "Tschechien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      15.47,
+      49.82
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇨🇿",
+    "einwohner": "11 Mio.",
+    "nachbarlaender": [
+      "Deutschland",
+      "Polen",
+      "Slowakei",
+      "Österreich"
+    ],
+    "info": "Tschechien liegt im Herzen Europas und ist ein Binnenland. Prag ist eine der am besten erhaltenen mittelalterlichen Städte Europas.",
+    "fun_fact": "Tschechien ist das Land mit dem höchsten Bierkonsum pro Kopf weltweit."
+  },
+  {
+    "id": "HU",
+    "name": "Ungarn",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.5,
+      47.16
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇭🇺",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Österreich",
+      "Slowakei",
+      "Ukraine",
+      "Rumänien",
+      "Serbien",
+      "Kroatien",
+      "Slowenien"
+    ],
+    "info": "Ungarn liegt in Mitteleuropa. Der Balaton ist der größte See Mitteleuropas und liegt ganz in Ungarn.",
+    "fun_fact": "Ungarn hat das drittälteste U-Bahn-System der Welt – nach London und Chicago."
+  },
+  {
+    "id": "RO",
+    "name": "Rumänien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      24.97,
+      45.94
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇷🇴",
+    "einwohner": "19 Mio.",
+    "nachbarlaender": [
+      "Ukraine",
+      "Moldova",
+      "Bulgarien",
+      "Serbien",
+      "Ungarn"
+    ],
+    "info": "Rumänien liegt in Südosteuropa und ist bekannt für die Karpaten und die Region Transsilvanien.",
+    "fun_fact": "Die Sage um Dracula stammt aus Rumänien – Vlad III. (der historische 'Dracula') war ein rumänischer Fürst."
+  },
+  {
+    "id": "HR",
+    "name": "Kroatien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      15.2,
+      45.1
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇭🇷",
+    "einwohner": "4 Mio.",
+    "nachbarlaender": [
+      "Slowenien",
+      "Ungarn",
+      "Serbien",
+      "Bosnien und Herzegowina",
+      "Montenegro"
+    ],
+    "info": "Kroatien liegt an der Adria und hat eine über 1.800 km lange Küstenlinie mit Hunderten von Inseln.",
+    "fun_fact": "Die Krawatte wurde in Kroatien erfunden – das Wort 'Krawatte' kommt von 'Kroate'."
+  },
+  {
+    "id": "UA",
+    "name": "Ukraine",
+    "kontinent": "Europa",
+    "koordinaten": [
+      31.17,
+      48.38
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇺🇦",
+    "einwohner": "44 Mio.",
+    "nachbarlaender": [
+      "Polen",
+      "Belarus",
+      "Russland",
+      "Moldawien",
+      "Rumänien",
+      "Ungarn",
+      "Slowakei"
+    ],
+    "info": "Die Ukraine ist das größte Land Europas, das vollständig in Europa liegt. Sie ist bekannt für ihre fruchtbaren Schwarzerdeböden.",
+    "fun_fact": "Die Ukraine wird 'die Kornkammer Europas' genannt – sie produziert einen riesigen Teil des weltweiten Weizens."
+  },
+  {
+    "id": "MA",
+    "name": "Marokko",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -7.09,
+      31.79
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇲🇦",
+    "einwohner": "37 Mio.",
+    "nachbarlaender": [
+      "Algerien",
+      "Mauretanien",
+      "Spanien"
+    ],
+    "info": "Marokko liegt im Nordwesten Afrikas und grenzt an die Straße von Gibraltar. Es ist das nächste afrikanische Land zu Europa.",
+    "fun_fact": "Marokko hat die älteste Universität der Welt: die Universität Karaouine in Fès, gegründet 859 n. Chr."
+  },
+  {
+    "id": "NG",
+    "name": "Nigeria",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      8.68,
+      9.08
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇳🇬",
+    "einwohner": "220 Mio.",
+    "nachbarlaender": [
+      "Benin",
+      "Niger",
+      "Tschad",
+      "Kamerun"
+    ],
+    "info": "Nigeria ist das bevölkerungsreichste Land Afrikas und liegt in Westafrika. Lagos ist eine der größten Städte der Welt.",
+    "fun_fact": "Nigeria hat die größte Filmindustrie Afrikas – 'Nollywood' produziert mehr Filme als Hollywood."
+  },
+  {
+    "id": "KE",
+    "name": "Kenia",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      37.91,
+      0.02
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇰🇪",
+    "einwohner": "55 Mio.",
+    "nachbarlaender": [
+      "Somalia",
+      "Äthiopien",
+      "Südsudan",
+      "Uganda",
+      "Tansania"
+    ],
+    "info": "Kenia liegt in Ostafrika direkt am Äquator. Es ist bekannt für seine Nationalparks und Tierwelt.",
+    "fun_fact": "Kenia produziert die schnellsten Langstreckenläufer der Welt – kenianische Athleten dominieren Marathon und 10.000m."
+  },
+  {
+    "id": "ET",
+    "name": "Äthiopien",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      40.49,
+      9.15
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇪🇹",
+    "einwohner": "126 Mio.",
+    "nachbarlaender": [
+      "Eritrea",
+      "Dschibuti",
+      "Somalia",
+      "Kenia",
+      "Südsudan",
+      "Sudan"
+    ],
+    "info": "Äthiopien ist das bevölkerungsreichste Binnenland der Welt. Es war eines der wenigen afrikanischen Länder, die nie kolonisiert wurden.",
+    "fun_fact": "Äthiopien hat seinen eigenen Kalender – dort ist es 7-8 Jahre hinter dem gregorianischen Kalender."
+  },
+  {
+    "id": "SA",
+    "name": "Saudi-Arabien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      45.08,
+      23.89
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇸🇦",
+    "einwohner": "35 Mio.",
+    "nachbarlaender": [
+      "Jordanien",
+      "Irak",
+      "Kuwait",
+      "Bahrain",
+      "Katar",
+      "VAE",
+      "Oman",
+      "Jemen"
+    ],
+    "info": "Saudi-Arabien ist das größte Land der Arabischen Halbinsel und hat die größten Ölreserven der Welt.",
+    "fun_fact": "Über 98% der Fläche Saudi-Arabiens sind Wüste."
+  },
+  {
+    "id": "IR",
+    "name": "Iran",
+    "kontinent": "Asien",
+    "koordinaten": [
+      53.69,
+      32.43
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇮🇷",
+    "einwohner": "87 Mio.",
+    "nachbarlaender": [
+      "Türkei",
+      "Irak",
+      "Armenien",
+      "Aserbaidschan",
+      "Turkmenistan",
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "info": "Der Iran liegt im Nahen Osten und ist einer der ältesten Kulturstaaten der Welt (ehemals Persien).",
+    "fun_fact": "Der Iran ist der weltweit größte Produzent von Safran – dem teuersten Gewürz der Welt."
+  },
+  {
+    "id": "KR",
+    "name": "Südkorea",
+    "kontinent": "Asien",
+    "koordinaten": [
+      127.77,
+      35.91
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇰🇷",
+    "einwohner": "52 Mio.",
+    "nachbarlaender": [
+      "Nordkorea"
+    ],
+    "info": "Südkorea liegt auf der Koreanischen Halbinsel in Ostasien. Es hat sich in 60 Jahren von einem der ärmsten zu einem der reichsten Länder entwickelt.",
+    "fun_fact": "Südkorea hat das schnellste Internet der Welt und die größte Dichte an Esports-Spielern."
+  },
+  {
+    "id": "TH",
+    "name": "Thailand",
+    "kontinent": "Asien",
+    "koordinaten": [
+      100.99,
+      15.87
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇹🇭",
+    "einwohner": "72 Mio.",
+    "nachbarlaender": [
+      "Myanmar",
+      "Laos",
+      "Kambodscha",
+      "Malaysia"
+    ],
+    "info": "Thailand liegt in Südostasien und ist bekannt für seine Tempel, Strände und Küche.",
+    "fun_fact": "Thailand bedeutet 'Land der Freien' – es ist das einzige Land in Südostasien, das nie kolonisiert wurde."
+  },
+  {
+    "id": "ID",
+    "name": "Indonesien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      113.92,
+      -0.79
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇮🇩",
+    "einwohner": "278 Mio.",
+    "nachbarlaender": [
+      "Malaysia",
+      "Papua-Neuguinea",
+      "Osttimor"
+    ],
+    "info": "Indonesien ist ein Inselstaat bestehend aus über 17.000 Inseln. Es ist das viertbevölkerungsreichste Land der Welt.",
+    "fun_fact": "Indonesien hat mehr Vulkane als jedes andere Land – über 400 aktive Vulkane."
+  },
+  {
+    "id": "PK",
+    "name": "Pakistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      69.35,
+      30.38
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇵🇰",
+    "einwohner": "230 Mio.",
+    "nachbarlaender": [
+      "Afghanistan",
+      "Iran",
+      "Indien",
+      "China"
+    ],
+    "info": "Pakistan liegt in Südasien und ist das sechstbevölkerungsreichste Land der Welt. Es hat den zweitgrößten Gletscher außerhalb der Polregionen.",
+    "fun_fact": "Pakistan hat K2 – den zweithöchsten Berg der Welt, der als schwieriger zu besteigen gilt als der Everest."
+  },
+  {
+    "id": "CL",
+    "name": "Chile",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -71.54,
+      -35.68
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇨🇱",
+    "einwohner": "19 Mio.",
+    "nachbarlaender": [
+      "Peru",
+      "Bolivien",
+      "Argentinien"
+    ],
+    "info": "Chile ist das längste und schmalste Land der Welt. Es erstreckt sich über 4.270 km von Nord nach Süd.",
+    "fun_fact": "Chile besitzt die Atacama-Wüste – die trockenste Wüste der Welt (kälter als die Sahara)."
+  },
+  {
+    "id": "CO",
+    "name": "Kolumbien",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -74.3,
+      4.57
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇨🇴",
+    "einwohner": "52 Mio.",
+    "nachbarlaender": [
+      "Panama",
+      "Venezuela",
+      "Brasilien",
+      "Peru",
+      "Ecuador"
+    ],
+    "info": "Kolumbien liegt im Norden Südamerikas und ist das einzige Land auf dem Kontinent mit Küsten am Atlantik und Pazifik.",
+    "fun_fact": "Kolumbien ist das Land mit der größten Artenvielfalt pro Quadratkilometer der Welt."
+  },
+  {
+    "id": "VN",
+    "name": "Vietnam",
+    "kontinent": "Asien",
+    "koordinaten": [
+      108.28,
+      14.06
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇻🇳",
+    "einwohner": "98 Mio.",
+    "nachbarlaender": [
+      "China",
+      "Laos",
+      "Kambodscha"
+    ],
+    "info": "Vietnam liegt in Südostasien und hat eine S-förmige Küstenlinie von über 3.400 km Länge.",
+    "fun_fact": "Vietnam ist der zweitgrößte Kaffeeproduzent der Welt nach Brasilien."
+  },
+  {
+    "id": "IL",
+    "name": "Israel",
+    "kontinent": "Asien",
+    "koordinaten": [
+      34.85,
+      31.05
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇮🇱",
+    "einwohner": "9 Mio.",
+    "nachbarlaender": [
+      "Libanon",
+      "Syrien",
+      "Jordanien",
+      "Ägypten"
+    ],
+    "info": "Israel liegt am östlichen Mittelmeer und ist eines der kleinsten Länder Asiens. Es ist eines der wenigen Demokratien im Nahen Osten.",
+    "fun_fact": "Israel ist das einzige Land mit einem Nationaltier (Wiedehopf) und einer Nationalblume (Anemone), die beide auf einem Briefmarken-Wettbewerb gewählt wurden."
+  },
+  {
+    "id": "NZ",
+    "name": "Neuseeland",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      172.07,
+      -40.9
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇳🇿",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "Australien"
+    ],
+    "info": "Neuseeland liegt im Südpazifik und besteht aus zwei Hauptinseln. Es war das erste Land der Welt, das Frauen das Wahlrecht gab.",
+    "fun_fact": "Neuseeland hat mehr Schafe als Menschen – etwa 6 Schafe pro Person."
+  },
+  {
+    "id": "PE",
+    "name": "Peru",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -75.02,
+      -9.19
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇵🇪",
+    "einwohner": "33 Mio.",
+    "nachbarlaender": [
+      "Ecuador",
+      "Kolumbien",
+      "Brasilien",
+      "Bolivien",
+      "Chile"
+    ],
+    "info": "Peru liegt in Südamerika und beherbergt die Inka-Ruinen Machu Picchu sowie den Titicacasee, den höchstgelegenen schiffbaren See der Welt.",
+    "fun_fact": "Peru ist die Heimat der Kartoffel – über 3.000 Sorten wachsen dort."
+  },
+  {
+    "id": "IE",
+    "name": "Irland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -8.24,
+      53.41
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇮🇪",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "Vereinigtes Königreich"
+    ],
+    "info": "Irland liegt auf einer Insel westlich von Großbritannien. Es ist bekannt für seine grünen Hügel, die ihm den Spitznamen 'Grüne Insel' eingebracht haben.",
+    "fun_fact": "Irland hat so viel Regen, dass es das grünste Land Europas ist – und trotzdem keine Schlangen (angeblich von St. Patrick vertrieben)."
+  },
+  {
+    "id": "SK",
+    "name": "Slowakei",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.7,
+      48.67
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇸🇰",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "Tschechien",
+      "Polen",
+      "Ukraine",
+      "Ungarn",
+      "Österreich"
+    ],
+    "info": "Die Slowakei liegt in Mitteleuropa und ist ein relativ junges Land – sie wurde erst 1993 gegründet, als sich die Tschechoslowakei aufspaltete.",
+    "fun_fact": "Die Slowakei hat mehr Burgen und Schlösser pro Einwohner als jedes andere Land Europas."
+  },
+  {
+    "id": "SI",
+    "name": "Slowenien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      14.99,
+      46.15
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇸🇮",
+    "einwohner": "2 Mio.",
+    "nachbarlaender": [
+      "Österreich",
+      "Italien",
+      "Kroatien",
+      "Ungarn"
+    ],
+    "info": "Slowenien ist eines der kleinsten Länder Europas, liegt aber an vier verschiedenen geografischen Regionen: Alpen, Mittelmeer, Pannonische Ebene und Dinarisches Gebirge.",
+    "fun_fact": "Slowenien hat das Wort 'love' in seinem Namen – und ist tatsächlich eines der glücklichsten Länder Europas."
+  },
+  {
+    "id": "RS",
+    "name": "Serbien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      21.01,
+      44.02
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇷🇸",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Ungarn",
+      "Rumänien",
+      "Bulgarien",
+      "Nordmazedonien",
+      "Albanien",
+      "Montenegro",
+      "Bosnien und Herzegowina",
+      "Kroatien"
+    ],
+    "info": "Serbien liegt auf der Balkanhalbinsel in Südosteuropa. Belgrad ist eine der ältesten Städte Europas und liegt am Zusammenfluss von Donau und Save.",
+    "fun_fact": "Nikola Tesla, der Erfinder des Wechselstroms, wurde in Serbien geboren."
+  },
+  {
+    "id": "BG",
+    "name": "Bulgarien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      25.49,
+      42.73
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇧🇬",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Rumänien",
+      "Serbien",
+      "Nordmazedonien",
+      "Griechenland",
+      "Türkei"
+    ],
+    "info": "Bulgarien liegt im Südosten Europas am Schwarzen Meer. Es ist eines der ältesten Länder Europas, gegründet 681 n. Chr.",
+    "fun_fact": "Bulgarien ist das Ursprungsland des Joghurts – das Bakterium Lactobacillus bulgaricus ist nach Bulgarien benannt."
+  },
+  {
+    "id": "DZ",
+    "name": "Algerien",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      1.66,
+      28.03
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇩🇿",
+    "einwohner": "45 Mio.",
+    "nachbarlaender": [
+      "Tunesien",
+      "Libyen",
+      "Niger",
+      "Mali",
+      "Mauretanien",
+      "Marokko"
+    ],
+    "info": "Algerien ist das größte Land Afrikas (und der arabischen Welt). Der größte Teil des Landes wird von der Sahara bedeckt.",
+    "fun_fact": "Über 80% Algeriens bestehen aus Sahara-Wüste – trotzdem ist es das flächengrößte Land Afrikas."
+  },
+  {
+    "id": "TN",
+    "name": "Tunesien",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      9.56,
+      33.89
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇹🇳",
+    "einwohner": "12 Mio.",
+    "nachbarlaender": [
+      "Algerien",
+      "Libyen"
+    ],
+    "info": "Tunesien liegt im Norden Afrikas am Mittelmeer. Es war der Ausgangspunkt des Arabischen Frühlings 2010.",
+    "fun_fact": "Teile von Tunesien wurden als Kulisse für Star Wars genutzt – der Planet Tatooine wurde dort gefilmt."
+  },
+  {
+    "id": "IQ",
+    "name": "Irak",
+    "kontinent": "Asien",
+    "koordinaten": [
+      43.68,
+      33.22
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇮🇶",
+    "einwohner": "41 Mio.",
+    "nachbarlaender": [
+      "Türkei",
+      "Iran",
+      "Kuwait",
+      "Saudi-Arabien",
+      "Jordanien",
+      "Syrien"
+    ],
+    "info": "Der Irak liegt in Mesopotamien, einer der ältesten Zivilisationsregionen der Welt, zwischen Tigris und Euphrat.",
+    "fun_fact": "Der Irak gilt als 'Wiege der Zivilisation' – hier entstand vor 5.000 Jahren das erste Schriftsystem der Welt."
+  },
+  {
+    "id": "JO",
+    "name": "Jordanien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      36.24,
+      30.58
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇯🇴",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Saudi-Arabien",
+      "Irak",
+      "Syrien",
+      "Israel"
+    ],
+    "info": "Jordanien liegt im Nahen Osten. Die antike Felsenstadt Petra ist eines der Weltwunder und liegt mitten in Jordanien.",
+    "fun_fact": "Das Tote Meer liegt zwischen Jordanien und Israel – es ist so salzig, dass man darin nicht untergehen kann."
+  },
+  {
+    "id": "BD",
+    "name": "Bangladesch",
+    "kontinent": "Asien",
+    "koordinaten": [
+      90.36,
+      23.68
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇧🇩",
+    "einwohner": "170 Mio.",
+    "nachbarlaender": [
+      "Indien",
+      "Myanmar"
+    ],
+    "info": "Bangladesch liegt in Südasien und ist eines der am dichtesten besiedelten Länder der Welt. Das Land liegt im Mündungsdelta von Ganges und Brahmaputra.",
+    "fun_fact": "Bangladesch bedeutet 'Land der Bengalen' – und die bengalische Sprache hat eine eigene Schrift, die fast wie Kunstzeichnungen aussieht."
+  },
+  {
+    "id": "MY",
+    "name": "Malaysia",
+    "kontinent": "Asien",
+    "koordinaten": [
+      109.7,
+      4.21
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇲🇾",
+    "einwohner": "33 Mio.",
+    "nachbarlaender": [
+      "Thailand",
+      "Indonesien",
+      "Brunei"
+    ],
+    "info": "Malaysia liegt in Südostasien und besteht aus zwei Teilen: dem Festland auf der Malaiischen Halbinsel und dem Teil auf der Insel Borneo.",
+    "fun_fact": "Die Petronas Towers in Kuala Lumpur waren von 1998 bis 2004 die höchsten Gebäude der Welt."
+  },
+  {
+    "id": "PH",
+    "name": "Philippinen",
+    "kontinent": "Asien",
+    "koordinaten": [
+      121.77,
+      12.88
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇵🇭",
+    "einwohner": "115 Mio.",
+    "nachbarlaender": [],
+    "info": "Die Philippinen sind ein Inselstaat in Südostasien bestehend aus 7.641 Inseln. Das Land liegt im sogenannten Pazifischen Feuerring.",
+    "fun_fact": "Auf den Philippinen gibt es mehr als 100 aktive Vulkane und die meisten Taifune der Welt treffen dort auf Land."
+  },
+  {
+    "id": "LK",
+    "name": "Sri Lanka",
+    "kontinent": "Asien",
+    "koordinaten": [
+      80.77,
+      7.87
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇱🇰",
+    "einwohner": "22 Mio.",
+    "nachbarlaender": [
+      "Indien"
+    ],
+    "info": "Sri Lanka ist eine Insel südlich von Indien im Indischen Ozean. Es wird auch 'Träne Indiens' genannt.",
+    "fun_fact": "Sri Lanka ist der größte Teeproduzent der Welt – 'Ceylon Tea' kommt vom früheren Namen des Landes."
+  },
+  {
+    "id": "VE",
+    "name": "Venezuela",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -66.59,
+      6.42
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇻🇪",
+    "einwohner": "32 Mio.",
+    "nachbarlaender": [
+      "Kolumbien",
+      "Brasilien",
+      "Guyana"
+    ],
+    "info": "Venezuela liegt im Norden Südamerikas und hat die größten Erdölreserven der Welt. Der Engel-Wasserfall ist der höchste Wasserfall der Welt.",
+    "fun_fact": "Der Engel-Wasserfall in Venezuela ist mit 979 Metern der höchste Wasserfall der Welt – er wurde von einem US-Piloten entdeckt."
+  },
+  {
+    "id": "EC",
+    "name": "Ecuador",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -78.18,
+      -1.83
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇪🇨",
+    "einwohner": "18 Mio.",
+    "nachbarlaender": [
+      "Kolumbien",
+      "Peru"
+    ],
+    "info": "Ecuador liegt genau auf dem Äquator – daher auch der Name. Es umfasst die Galápagos-Inseln, die Charles Darwin zur Evolutionstheorie inspirierten.",
+    "fun_fact": "Auf den Galápagos-Inseln (Ecuador) entstanden Darwins Ideen zur Evolutionstheorie – die Riesenschildkröten leben dort bis zu 200 Jahre."
+  },
+  {
+    "id": "UY",
+    "name": "Uruguay",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -55.77,
+      -32.52
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇺🇾",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Argentinien",
+      "Brasilien"
+    ],
+    "info": "Uruguay ist das kleinste spanischsprachige Land Südamerikas. Es gilt als eines der stabilsten Demokratien und fortschrittlichsten Länder Lateinamerikas.",
+    "fun_fact": "Uruguay war das erste Land weltweit, das Marihuana staatlich reguliert hat."
+  },
+  {
+    "id": "CU",
+    "name": "Kuba",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -79.52,
+      21.52
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇨🇺",
+    "einwohner": "11 Mio.",
+    "nachbarlaender": [],
+    "info": "Kuba ist die größte Insel der Karibik. Die Hauptstadt Havanna ist bekannt für ihre farbenfrohe Kolonialarchitektur und alte Autos.",
+    "fun_fact": "In Kuba fahren noch heute Tausende Autos aus den 1950er Jahren – wegen der Isolation bekam das Land jahrzehntelang keine neuen Fahrzeuge."
+  },
+  {
+    "id": "KZ",
+    "name": "Kasachstan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      66.92,
+      48.02
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇰🇿",
+    "einwohner": "19 Mio.",
+    "nachbarlaender": [
+      "Russland",
+      "China",
+      "Kirgisistan",
+      "Usbekistan",
+      "Turkmenistan"
+    ],
+    "info": "Kasachstan ist das neuntgrößte Land der Welt und das größte Binnenland. Es liegt zwischen Russland und China.",
+    "fun_fact": "Das erste Weltraumbahnhof der Erde (Baikonur) liegt in Kasachstan – von dort starteten Juri Gagarin und viele Raumfahrer."
+  },
+  {
+    "id": "MZ",
+    "name": "Mosambik",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      34.3,
+      -18.67
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇿",
+    "einwohner": "32 Mio.",
+    "nachbarlaender": [
+      "Tansania",
+      "Malawi",
+      "Sambia",
+      "Simbabwe",
+      "Eswatini",
+      "Südafrika"
+    ],
+    "info": "Mosambik liegt an der Ostküste Afrikas. Es hat eine über 2.700 km lange Küstenlinie am Indischen Ozean.",
+    "fun_fact": "Mosambik ist das einzige Land der Welt, dessen Flagge eine AK-47 abbildet."
+  },
+  {
+    "id": "MM",
+    "name": "Myanmar",
+    "kontinent": "Asien",
+    "koordinaten": [
+      95.96,
+      21.91
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇲",
+    "einwohner": "54 Mio.",
+    "nachbarlaender": [
+      "China",
+      "Laos",
+      "Thailand",
+      "Bangladesh",
+      "Indien"
+    ],
+    "info": "Myanmar (früher Birma) liegt in Südostasien. Es hat über 135 anerkannte ethnische Gruppen.",
+    "fun_fact": "Myanmar hat die meisten buddhistischen Tempel der Welt – die Ebene von Bagan hat über 2.000 alte Pagoden."
+  },
+  {
+    "id": "BO",
+    "name": "Bolivien",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -64.67,
+      -16.29
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇧🇴",
+    "einwohner": "12 Mio.",
+    "nachbarlaender": [
+      "Peru",
+      "Chile",
+      "Argentinien",
+      "Paraguay",
+      "Brasilien"
+    ],
+    "info": "Bolivien ist ein Binnenland in Südamerika. Es hat zwei Hauptstädte: Sucre (Verfassungshauptstadt) und La Paz (Regierungssitz).",
+    "fun_fact": "In La Paz, der höchstgelegenen Hauptstadt der Welt, kochen Nudeln anders – weil das Wasser schon bei 89°C siedet."
+  },
+  {
+    "id": "KG",
+    "name": "Kirgisistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      74.77,
+      41.2
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇰🇬",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Kasachstan",
+      "Usbekistan",
+      "Tadschikistan",
+      "China"
+    ],
+    "info": "Kirgisistan liegt in Zentralasien und ist ein bergiges Binnenland. Mehr als 90% des Landes liegt über 1.500 Meter.",
+    "fun_fact": "Das kirgisische Nationalepos 'Manas' ist das längste Heldengedicht der Welt – 20x länger als Homers Odyssee."
+  },
+  {
+    "id": "IS",
+    "name": "Island",
+    "kontinent": "Europa",
+    "koordinaten": [
+      -19.02,
+      64.96
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇮🇸",
+    "einwohner": "0,37 Mio.",
+    "nachbarlaender": [],
+    "info": "Island ist eine Vulkaninsel im Nordatlantik zwischen Europa und Nordamerika. Es ist das am dünnsten besiedelte Land Europas.",
+    "fun_fact": "Island hat keine Mücken – das Klima ist zu kalt und unbeständig für sie."
+  },
+  {
+    "id": "MN",
+    "name": "Mongolei",
+    "kontinent": "Asien",
+    "koordinaten": [
+      103.85,
+      46.86
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇳",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Russland",
+      "China"
+    ],
+    "info": "Die Mongolei ist das am dünnsten besiedelte Land der Welt. Ein Drittel der Bevölkerung lebt als Nomaden.",
+    "fun_fact": "Die Mongolei war einst das größte zusammenhängende Landreich der Geschichte – das Mongolische Reich unter Dschingis Khan."
+  },
+  {
+    "id": "UZ",
+    "name": "Usbekistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      63.95,
+      41.38
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇺🇿",
+    "einwohner": "36 Mio.",
+    "nachbarlaender": [
+      "Kasachstan",
+      "Kirgisistan",
+      "Tadschikistan",
+      "Afghanistan",
+      "Turkmenistan"
+    ],
+    "info": "Usbekistan liegt in Zentralasien und ist bekannt für die historischen Städte Samarkand und Buchara an der alten Seidenstraße.",
+    "fun_fact": "Samarkand in Usbekistan ist eine der ältesten bewohnten Städte der Welt – über 2.750 Jahre alt."
+  },
+  {
+    "id": "SD",
+    "name": "Sudan",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      30.22,
+      12.86
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇸🇩",
+    "einwohner": "46 Mio.",
+    "nachbarlaender": [
+      "Ägypten",
+      "Libyen",
+      "Tschad",
+      "Zentralafrikanische Republik",
+      "Südsudan",
+      "Äthiopien",
+      "Eritrea"
+    ],
+    "info": "Sudan liegt im Nordosten Afrikas. Bis 2011 war es das größte Land Afrikas, bis der Südsudan sich abspaltete.",
+    "fun_fact": "Im Sudan gibt es mehr Pyramiden als in Ägypten – über 200 nubische Pyramiden."
+  },
+  {
+    "id": "AO",
+    "name": "Angola",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      17.87,
+      -11.2
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇦🇴",
+    "einwohner": "35 Mio.",
+    "nachbarlaender": [
+      "Kongo",
+      "DR Kongo",
+      "Sambia",
+      "Namibia"
+    ],
+    "info": "Angola liegt in Südwestafrika. Es hat große Ölreserven und Diamantvorkommen, gehört aber trotzdem zu den ärmsten Ländern.",
+    "fun_fact": "Angola hat Cabinda – eine Exklave, die vollständig vom Hauptland getrennt ist und zwischen dem Kongo und DR Kongo liegt."
+  },
+  {
+    "id": "TZ",
+    "name": "Tansania",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      34.89,
+      -6.37
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇹🇿",
+    "einwohner": "63 Mio.",
+    "nachbarlaender": [
+      "Kenia",
+      "Uganda",
+      "Ruanda",
+      "Burundi",
+      "DR Kongo",
+      "Sambia",
+      "Malawi",
+      "Mosambik"
+    ],
+    "info": "Tansania liegt in Ostafrika und beherbergt den Kilimandscharo, den höchsten Berg Afrikas.",
+    "fun_fact": "Der Kilimandscharo ist so hoch, dass er trotz seiner Lage am Äquator das ganze Jahr über schneebedeckt ist (obwohl der Schnee schmilzt)."
+  },
+  {
+    "id": "GH",
+    "name": "Ghana",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -1.02,
+      7.95
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇬🇭",
+    "einwohner": "33 Mio.",
+    "nachbarlaender": [
+      "Burkina Faso",
+      "Elfenbeinküste",
+      "Togo"
+    ],
+    "info": "Ghana liegt in Westafrika am Golf von Guinea. Es war das erste afrikanische Land südlich der Sahara, das 1957 die Unabhängigkeit erlangte.",
+    "fun_fact": "Ghana ist einer der größten Kakao-Produzenten der Welt – ein Großteil der Schokolade stammt von dort."
+  },
+  {
+    "id": "KH",
+    "name": "Kambodscha",
+    "kontinent": "Asien",
+    "koordinaten": [
+      104.99,
+      12.57
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇰🇭",
+    "einwohner": "17 Mio.",
+    "nachbarlaender": [
+      "Thailand",
+      "Laos",
+      "Vietnam"
+    ],
+    "info": "Kambodscha liegt in Südostasien. Angkor Wat ist der größte religiöse Baukomplex der Welt.",
+    "fun_fact": "Kambodscha ist das einzige Land der Welt, dessen Flagge ein Gebäude zeigt: Angkor Wat."
+  },
+  {
+    "id": "NP",
+    "name": "Nepal",
+    "kontinent": "Asien",
+    "koordinaten": [
+      84.12,
+      28.39
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇳🇵",
+    "einwohner": "30 Mio.",
+    "nachbarlaender": [
+      "Indien",
+      "China"
+    ],
+    "info": "Nepal liegt im Himalaya zwischen Indien und China. Es beherbergt 8 der 10 höchsten Berge der Welt, darunter den Everest.",
+    "fun_fact": "Nepal hat die einzige nicht-rechteckige Nationalflagge der Welt – sie besteht aus zwei übereinanderliegenden Dreiecken."
+  },
+  {
+    "id": "SR",
+    "name": "Suriname",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -56.02,
+      3.92
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇸🇷",
+    "einwohner": "0,6 Mio.",
+    "nachbarlaender": [
+      "Guyana",
+      "Brasilien",
+      "Französisch-Guayana"
+    ],
+    "info": "Suriname ist das kleinste souveräne Land Südamerikas. Über 90% des Landes ist von Regenwald bedeckt.",
+    "fun_fact": "Suriname ist das einzige Land in Südamerika, wo Niederländisch Amtssprache ist."
+  },
+  {
+    "id": "MG",
+    "name": "Madagaskar",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      46.87,
+      -18.77
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇬",
+    "einwohner": "28 Mio.",
+    "nachbarlaender": [],
+    "info": "Madagaskar ist eine große Insel vor der Ostküste Afrikas. Sie hat sich vor ca. 88 Millionen Jahren von Afrika getrennt.",
+    "fun_fact": "Über 90% der Tier- und Pflanzenarten Madagaskars kommen nirgendwo sonst auf der Welt vor."
+  },
+  {
+    "id": "AL",
+    "name": "Albanien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      20.17,
+      41.15
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇦🇱",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Montenegro",
+      "Nordmazedonien",
+      "Griechenland"
+    ],
+    "info": "Albanien liegt auf der Balkanhalbinsel am Adriatischen Meer. Es ist eines der jüngsten Länder, das sich für die Demokratie geöffnet hat.",
+    "fun_fact": "In Albanien bedeutet Kopfschütteln 'Ja' und Nicken 'Nein' – genau umgekehrt wie im Rest der Welt."
+  },
+  {
+    "id": "EE",
+    "name": "Estland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      25.01,
+      58.6
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇪🇪",
+    "einwohner": "1,3 Mio.",
+    "nachbarlaender": [
+      "Lettland",
+      "Russland"
+    ],
+    "info": "Estland liegt im Nordosten Europas an der Ostsee. Es ist das digital fortschrittlichste Land der Welt – fast alle Behördengänge laufen online.",
+    "fun_fact": "Estland ist die digitale Hauptstadt der Welt – von der Steuererklärung bis zur Stimmabgabe läuft alles digital, sogar für Online-Staatsbürger."
+  },
+  {
+    "id": "LV",
+    "name": "Lettland",
+    "kontinent": "Europa",
+    "koordinaten": [
+      24.6,
+      56.88
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇱🇻",
+    "einwohner": "2 Mio.",
+    "nachbarlaender": [
+      "Estland",
+      "Russland",
+      "Weißrussland",
+      "Litauen"
+    ],
+    "info": "Lettland liegt im Baltikum an der Ostsee zwischen Estland und Litauen. Die Hauptstadt Riga hat eine der schönsten Art-Nouveau-Architekturen Europas.",
+    "fun_fact": "Riga hat mehr Art-Nouveau-Gebäude als jede andere Stadt der Welt – ein Drittel aller Gebäude im Stadtzentrum sind im Jugendstil gebaut."
+  },
+  {
+    "id": "LT",
+    "name": "Litauen",
+    "kontinent": "Europa",
+    "koordinaten": [
+      23.88,
+      55.17
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇱🇹",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Lettland",
+      "Weißrussland",
+      "Polen",
+      "Russland"
+    ],
+    "info": "Litauen ist das südlichste der drei baltischen Länder. Das geografische Zentrum Europas befindet sich in der Nähe von Vilnius.",
+    "fun_fact": "Das geografische Zentrum Europas liegt in Litauen – genau 26 km nördlich von Vilnius."
+  },
+  {
+    "id": "CI",
+    "name": "Elfenbeinküste",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -5.55,
+      7.54
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇨🇮",
+    "einwohner": "27 Mio.",
+    "nachbarlaender": [
+      "Guinea",
+      "Liberia",
+      "Ghana",
+      "Burkina Faso",
+      "Mali"
+    ],
+    "info": "Die Elfenbeinküste (Côte d'Ivoire) liegt in Westafrika am Golf von Guinea. Sie ist der weltgrößte Produzent von Kakao.",
+    "fun_fact": "Die Elfenbeinküste produziert über 40% des weltweiten Kakaos – ein Großteil der Schokolade weltweit stammt von dort."
+  },
+  {
+    "id": "CM",
+    "name": "Kamerun",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      12.35,
+      5.69
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇨🇲",
+    "einwohner": "28 Mio.",
+    "nachbarlaender": [
+      "Nigeria",
+      "Tschad",
+      "Zentralafrikanische Republik",
+      "Kongo",
+      "Gabun",
+      "Äquatorialguinea"
+    ],
+    "info": "Kamerun liegt in Zentralafrika und wird oft 'Afrika en miniature' genannt, weil es fast alle Ökosysteme Afrikas in sich vereint.",
+    "fun_fact": "Kamerun wird 'Afrika im Kleinen' genannt – es hat Wüste, Savanne, Regenwald, Berge und Küste alles in einem Land."
+  },
+  {
+    "id": "CD",
+    "name": "DR Kongo",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      23.65,
+      -4.04
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇨🇩",
+    "einwohner": "100 Mio.",
+    "nachbarlaender": [
+      "Zentralafrikanische Republik",
+      "Südsudan",
+      "Uganda",
+      "Ruanda",
+      "Burundi",
+      "Tansania",
+      "Sambia",
+      "Angola",
+      "Kongo"
+    ],
+    "info": "Die Demokratische Republik Kongo ist das zweitgrößte Land Afrikas. Der Kongoregenwald ist der zweitgrößte Regenwald der Welt.",
+    "fun_fact": "Der Kongo-Fluss ist der tiefste Fluss der Welt – an manchen Stellen über 220 Meter tief."
+  },
+  {
+    "id": "ZM",
+    "name": "Sambia",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      27.85,
+      -13.13
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇿🇲",
+    "einwohner": "20 Mio.",
+    "nachbarlaender": [
+      "DR Kongo",
+      "Tansania",
+      "Malawi",
+      "Mosambik",
+      "Simbabwe",
+      "Botswana",
+      "Namibia",
+      "Angola"
+    ],
+    "info": "Sambia liegt im südlichen Afrika. Die Victoria Falls – einer der größten Wasserfälle der Welt – liegen an der Grenze zu Simbabwe.",
+    "fun_fact": "Die Victoriafälle an der Grenze zwischen Sambia und Simbabwe erzeugen so viel Nebel, dass man sie aus 50 km Entfernung sehen kann."
+  },
+  {
+    "id": "ZW",
+    "name": "Simbabwe",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      29.15,
+      -20.0
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇿🇼",
+    "einwohner": "16 Mio.",
+    "nachbarlaender": [
+      "Sambia",
+      "Mosambik",
+      "Südafrika",
+      "Botswana"
+    ],
+    "info": "Simbabwe liegt im südlichen Afrika. Es ist bekannt für die antiken Ruinen von Groß-Simbabwe, nach denen das Land benannt ist.",
+    "fun_fact": "Simbabwe hatte 2008 die höchste Inflation der Geschichte – Preise verdoppelten sich jeden Tag."
+  },
+  {
+    "id": "SN",
+    "name": "Senegal",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -14.46,
+      14.5
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇸🇳",
+    "einwohner": "17 Mio.",
+    "nachbarlaender": [
+      "Mauretanien",
+      "Mali",
+      "Guinea",
+      "Guinea-Bissau",
+      "Gambia"
+    ],
+    "info": "Senegal liegt im westlichsten Punkt Afrikas. Der Punkt Cabo Verde ist der westlichste Punkt des afrikanischen Festlandes.",
+    "fun_fact": "Senegal umschließt fast vollständig ein anderes Land: Gambia liegt wie eine Insel mitten in Senegal."
+  },
+  {
+    "id": "AF",
+    "name": "Afghanistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      67.71,
+      33.93
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇦🇫",
+    "einwohner": "40 Mio.",
+    "nachbarlaender": [
+      "Pakistan",
+      "Iran",
+      "Turkmenistan",
+      "Usbekistan",
+      "Tadschikistan",
+      "China"
+    ],
+    "info": "Afghanistan liegt in Zentralasien und ist ein Binnenland. Es liegt auf der alten Seidenstraße und war über Jahrhunderte eine Kreuzung der Kulturen.",
+    "fun_fact": "Afghanistan liegt genau im Mittelpunkt der alten Seidenstraße – hier kreuzten sich Handelsrouten von Europa, China und Indien."
+  },
+  {
+    "id": "SY",
+    "name": "Syrien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      38.3,
+      34.8
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇸🇾",
+    "einwohner": "22 Mio.",
+    "nachbarlaender": [
+      "Türkei",
+      "Irak",
+      "Jordanien",
+      "Israel",
+      "Libanon"
+    ],
+    "info": "Syrien liegt im Nahen Osten und beherbergt Damaskus – eine der ältesten dauerhaft bewohnten Städte der Welt.",
+    "fun_fact": "Damaskus (Syriens Hauptstadt) ist eine der ältesten Städte der Welt – seit über 10.000 Jahren bewohnt."
+  },
+  {
+    "id": "PY",
+    "name": "Paraguay",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -58.44,
+      -23.44
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇵🇾",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Argentinien",
+      "Bolivien",
+      "Brasilien"
+    ],
+    "info": "Paraguay ist ein Binnenland in Südamerika. Es ist eines der wenigen Länder, deren Flagge auf Vorder- und Rückseite unterschiedliche Motive hat.",
+    "fun_fact": "Paraguay hat die einzige Flagge der Welt, die auf Vorder- und Rückseite unterschiedliche Wappen trägt."
+  },
+  {
+    "id": "GT",
+    "name": "Guatemala",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -90.23,
+      15.78
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇬🇹",
+    "einwohner": "17 Mio.",
+    "nachbarlaender": [
+      "Mexiko",
+      "Belize",
+      "Honduras",
+      "El Salvador"
+    ],
+    "info": "Guatemala liegt in Mittelamerika und beherbergt zahlreiche Maya-Ruinen, darunter Tikal – eine der größten Maya-Städte.",
+    "fun_fact": "Guatemala hat mehr als 30 Vulkane, von denen 4 aktiv sind – eine der vulkanreichsten Regionen der Welt."
+  },
+  {
+    "id": "HN",
+    "name": "Honduras",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -86.24,
+      14.02
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇭🇳",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Guatemala",
+      "El Salvador",
+      "Nicaragua"
+    ],
+    "info": "Honduras liegt in Mittelamerika und hat sowohl eine Karibik- als auch eine Pazifikküste. Die Maya-Ruinen von Copán sind ein UNESCO-Welterbe.",
+    "fun_fact": "1969 führten Honduras und El Salvador den einzigen 'Fußballkrieg' der Geschichte – ein Krieg, der durch Spannungen rund um ein Fußballspiel ausgelöst wurde."
+  },
+  {
+    "id": "PG",
+    "name": "Papua-Neuguinea",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      143.96,
+      -6.31
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇵🇬",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Indonesien",
+      "Australien"
+    ],
+    "info": "Papua-Neuguinea liegt auf der östlichen Hälfte der Insel Neuguinea und ist einer der sprachlich vielfältigsten Orte der Welt.",
+    "fun_fact": "In Papua-Neuguinea werden über 850 verschiedene Sprachen gesprochen – das sind fast 12% aller Sprachen der Welt."
+  },
+  {
+    "id": "FJ",
+    "name": "Fidschi",
+    "kontinent": "Ozeanien",
+    "koordinaten": [
+      178.07,
+      -17.71
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇫🇯",
+    "einwohner": "0,9 Mio.",
+    "nachbarlaender": [],
+    "info": "Fidschi ist ein Inselstaat im Südpazifik, bestehend aus über 330 Inseln. Es liegt nahe der Datumsgrenze.",
+    "fun_fact": "Fidschi liegt so nah an der Datumsgrenze (180°), dass die Inseln auf verschiedenen Seiten liegen – Fidschi kann als erstes oder letztes Land den Neujahrstag begrüßen."
+  },
+  {
+    "id": "AE",
+    "name": "Vereinigte Arabische Emirate",
+    "kontinent": "Asien",
+    "koordinaten": [
+      53.85,
+      23.42
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇦🇪",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Saudi-Arabien",
+      "Oman"
+    ],
+    "info": "Die VAE liegen auf der Arabischen Halbinsel. Dubai ist ein globales Wirtschafts- und Tourismuszentrum, Heimat des höchsten Gebäudes der Welt.",
+    "fun_fact": "Der Burj Khalifa in Dubai ist mit 828 Metern das höchste Gebäude der Welt – vom Lift bis zur Spitze sind es über 160 Stockwerke."
+  },
+  {
+    "id": "GE",
+    "name": "Georgien",
+    "kontinent": "Asien",
+    "koordinaten": [
+      43.36,
+      42.32
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇬🇪",
+    "einwohner": "4 Mio.",
+    "nachbarlaender": [
+      "Russland",
+      "Türkei",
+      "Armenien",
+      "Aserbaidschan"
+    ],
+    "info": "Georgien liegt am Kaukasus zwischen Europa und Asien. Es gilt als Heimat des Weins – hier wurde Wein vor 8.000 Jahren erfunden.",
+    "fun_fact": "Georgien ist die Heimat des Weins – archäologische Funde belegen, dass hier vor 8.000 Jahren erstmals Wein gekeltert wurde."
+  },
+  {
+    "id": "LB",
+    "name": "Libanon",
+    "kontinent": "Asien",
+    "koordinaten": [
+      35.86,
+      33.85
+    ],
+    "schwierigkeit": "mittel",
+    "flagge": "🇱🇧",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Syrien",
+      "Israel"
+    ],
+    "info": "Der Libanon liegt am östlichen Mittelmeer. Beirut war einst das 'Paris des Nahen Ostens' und ein bedeutendes Kulturzentrum.",
+    "fun_fact": "Die Zedern Libanons sind so ikonisch, dass sie auf der Nationalflagge abgebildet sind – sie wurden schon von den Phöniziern vor 3.000 Jahren geschätzt."
+  },
+  {
+    "id": "BA",
+    "name": "Bosnien und Herzegowina",
+    "kontinent": "Europa",
+    "koordinaten": [
+      17.68,
+      44.17
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇧🇦",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Kroatien",
+      "Serbien",
+      "Montenegro"
+    ],
+    "info": "Bosnien und Herzegowina liegt auf dem Balkan und hat nur einen kleinen Meereszugang an der Adria. Sarajevo war Austragungsort der Olympischen Spiele 1984.",
+    "fun_fact": "Sarajevo war 1984 Austragungsort der Olympischen Winterspiele – und wenige Jahre später Schauplatz des längsten Stadtsiegels in modernen Kriegen."
+  },
+  {
+    "id": "ME",
+    "name": "Montenegro",
+    "kontinent": "Europa",
+    "koordinaten": [
+      19.37,
+      42.71
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇪",
+    "einwohner": "0,6 Mio.",
+    "nachbarlaender": [
+      "Kroatien",
+      "Bosnien und Herzegowina",
+      "Serbien",
+      "Kosovo",
+      "Albanien"
+    ],
+    "info": "Montenegro ist eines der kleinsten Länder Europas und liegt an der Adriaküste. Der Name bedeutet 'Schwarzer Berg'.",
+    "fun_fact": "Montenegro bedeutet 'Schwarzer Berg' – benannt nach dem dunklen Erscheinungsbild des Mount Lovćen aus der Adria betrachtet."
+  },
+  {
+    "id": "MK",
+    "name": "Nordmazedonien",
+    "kontinent": "Europa",
+    "koordinaten": [
+      21.74,
+      41.61
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇰",
+    "einwohner": "2 Mio.",
+    "nachbarlaender": [
+      "Serbien",
+      "Kosovo",
+      "Albanien",
+      "Griechenland",
+      "Bulgarien"
+    ],
+    "info": "Nordmazedonien liegt auf dem Balkan und ist das Geburtsland von Alexander dem Großen. Das Land wurde 2019 in Nordmazedonien umbenannt.",
+    "fun_fact": "Alexander der Große, einer der größten Feldherren der Geschichte, stammte aus dem heutigen Nordmazedonien."
+  },
+  {
+    "id": "MD",
+    "name": "Moldova",
+    "kontinent": "Europa",
+    "koordinaten": [
+      28.37,
+      47.41
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇩",
+    "einwohner": "3 Mio.",
+    "nachbarlaender": [
+      "Rumänien",
+      "Ukraine"
+    ],
+    "info": "Moldova ist eines der kleinsten und ärmsten Länder Europas, gelegen zwischen Rumänien und der Ukraine. Es ist eines der größten Weinbauländer pro Kopf.",
+    "fun_fact": "Moldova hat pro Einwohner mehr Weinberge als fast jedes andere Land – Wein ist eine der wichtigsten Exportgüter."
+  },
+  {
+    "id": "AZ",
+    "name": "Aserbaidschan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      47.58,
+      40.14
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇦🇿",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Russland",
+      "Georgien",
+      "Armenien",
+      "Iran",
+      "Türkei"
+    ],
+    "info": "Aserbaidschan liegt am Kaspischen Meer und wird als 'Land des Feuers' bezeichnet, weil auf dem Staatsgebiet natürliche Gasflammen aus dem Boden kommen.",
+    "fun_fact": "In Aserbaidschan brennen seit Jahrtausenden natürliche Gasflammen aus dem Boden – daher der Beiname 'Land des Feuers'."
+  },
+  {
+    "id": "OM",
+    "name": "Oman",
+    "kontinent": "Asien",
+    "koordinaten": [
+      55.92,
+      21.51
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇴🇲",
+    "einwohner": "5 Mio.",
+    "nachbarlaender": [
+      "VAE",
+      "Saudi-Arabien",
+      "Jemen"
+    ],
+    "info": "Oman liegt auf der Arabischen Halbinsel am Indischen Ozean. Es ist eines der stabilsten und sichersten Länder des Nahen Ostens.",
+    "fun_fact": "Oman war einst ein mächtiges Seefahrtsreich – omanische Händler handelten von Afrika bis nach China, lange bevor Europa die Seewege entdeckte."
+  },
+  {
+    "id": "LY",
+    "name": "Libyen",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      17.23,
+      26.34
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇱🇾",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Ägypten",
+      "Sudan",
+      "Tschad",
+      "Niger",
+      "Algerien",
+      "Tunesien"
+    ],
+    "info": "Libyen liegt in Nordafrika und ist das viertgrößte Land Afrikas. Über 90% des Landes sind Wüste.",
+    "fun_fact": "In Libyen wurde 1922 die höchste je gemessene Lufttemperatur der Erde aufgezeichnet: 58°C in der Wüste Al-Aziziyah."
+  },
+  {
+    "id": "TD",
+    "name": "Tschad",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      18.73,
+      15.45
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇹🇩",
+    "einwohner": "17 Mio.",
+    "nachbarlaender": [
+      "Libyen",
+      "Sudan",
+      "Zentralafrikanische Republik",
+      "Kamerun",
+      "Nigeria",
+      "Niger"
+    ],
+    "info": "Tschad ist ein Binnenland in Zentralafrika. Der Tschadsee, nach dem das Land benannt ist, ist in den letzten Jahrzehnten auf ein Zehntel seiner ursprünglichen Größe geschrumpft.",
+    "fun_fact": "Der Tschadsee ist in 50 Jahren auf ein Zehntel seiner früheren Größe geschrumpft – eines der sichtbarsten Zeichen des Klimawandels in Afrika."
+  },
+  {
+    "id": "ML",
+    "name": "Mali",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -1.98,
+      17.57
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇲🇱",
+    "einwohner": "22 Mio.",
+    "nachbarlaender": [
+      "Algerien",
+      "Niger",
+      "Burkina Faso",
+      "Elfenbeinküste",
+      "Guinea",
+      "Senegal",
+      "Mauretanien"
+    ],
+    "info": "Mali ist eines der größten Länder Afrikas. Im Mittelalter war das Malireich eines der reichsten und mächtigsten Reiche der Welt.",
+    "fun_fact": "Der mittelalterliche König Mansa Musa von Mali war möglicherweise der reichste Mensch der Geschichte – sein Reichtum aus Gold und Salz übersteigt heute selbst Elon Musks Vermögen."
+  },
+  {
+    "id": "RW",
+    "name": "Ruanda",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      29.87,
+      -1.94
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇷🇼",
+    "einwohner": "14 Mio.",
+    "nachbarlaender": [
+      "Uganda",
+      "Tansania",
+      "Burundi",
+      "DR Kongo"
+    ],
+    "info": "Ruanda liegt in Ostafrika und wird 'Land der tausend Hügel' genannt. Es hat sich nach dem Genozid 1994 bemerkenswert schnell entwickelt.",
+    "fun_fact": "Ruanda hat das höchste Verhältnis weiblicher Parlamentsmitglieder weltweit – über 60% der Parlamentssitze sind von Frauen besetzt."
+  },
+  {
+    "id": "BF",
+    "name": "Burkina Faso",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      -1.56,
+      12.36
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇧🇫",
+    "einwohner": "22 Mio.",
+    "nachbarlaender": [
+      "Mali",
+      "Niger",
+      "Benin",
+      "Togo",
+      "Ghana",
+      "Elfenbeinküste"
+    ],
+    "info": "Burkina Faso ist ein Binnenland in Westafrika. Der Name bedeutet 'Land der ehrenhaften Menschen' in den Sprachen Mooré und Dioula.",
+    "fun_fact": "Burkina Faso bedeutet 'Land der ehrenhaften Menschen' – der Name wurde 1984 von Präsident Thomas Sankara geprägt."
+  },
+  {
+    "id": "UG",
+    "name": "Uganda",
+    "kontinent": "Afrika",
+    "koordinaten": [
+      32.29,
+      1.37
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇺🇬",
+    "einwohner": "48 Mio.",
+    "nachbarlaender": [
+      "Südsudan",
+      "Kenia",
+      "Tansania",
+      "Ruanda",
+      "DR Kongo"
+    ],
+    "info": "Uganda liegt in Ostafrika und ist bekannt für seine Berggorillas. Der Viktoriasee – der größte See Afrikas – liegt teilweise in Uganda.",
+    "fun_fact": "Uganda hat eine der jüngsten Bevölkerungen der Welt – über die Hälfte der Menschen ist unter 15 Jahre alt."
+  },
+  {
+    "id": "TM",
+    "name": "Turkmenistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      58.99,
+      38.97
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇹🇲",
+    "einwohner": "6 Mio.",
+    "nachbarlaender": [
+      "Kasachstan",
+      "Usbekistan",
+      "Afghanistan",
+      "Iran"
+    ],
+    "info": "Turkmenistan ist ein Binnenland in Zentralasien. Es ist eines der abgeschlossensten Länder der Welt mit riesigen Erdgasreserven.",
+    "fun_fact": "In Turkmenistan brennt seit 1971 ein Gaskrater in der Wüste ununterbrochen – die Einheimischen nennen ihn 'Tor zur Hölle'."
+  },
+  {
+    "id": "TJ",
+    "name": "Tadschikistan",
+    "kontinent": "Asien",
+    "koordinaten": [
+      71.28,
+      38.86
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇹🇯",
+    "einwohner": "10 Mio.",
+    "nachbarlaender": [
+      "Usbekistan",
+      "Kirgisistan",
+      "China",
+      "Afghanistan"
+    ],
+    "info": "Tadschikistan liegt in Zentralasien und ist das gebirgigste Land der GUS-Staaten. Über 90% des Landes sind Gebirge.",
+    "fun_fact": "In Tadschikistan liegt der Fedtschenko-Gletscher – der längste Gletscher außerhalb der Polargebiete mit 77 km Länge."
+  },
+  {
+    "id": "NI",
+    "name": "Nicaragua",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -85.21,
+      12.87
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇳🇮",
+    "einwohner": "7 Mio.",
+    "nachbarlaender": [
+      "Honduras",
+      "Costa Rica"
+    ],
+    "info": "Nicaragua ist das größte Land Mittelamerikas und hat sowohl eine Karibik- als auch eine Pazifikküste. Es beherbergt zwei der größten Seen Zentralamerikas.",
+    "fun_fact": "Im Nicaraguasee – dem größten See Zentralamerikas – gibt es die einzigen Süßwasserhaie der Welt."
+  },
+  {
+    "id": "DO",
+    "name": "Dominikanische Republik",
+    "kontinent": "Nordamerika",
+    "koordinaten": [
+      -70.16,
+      18.74
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇩🇴",
+    "einwohner": "11 Mio.",
+    "nachbarlaender": [
+      "Haiti"
+    ],
+    "info": "Die Dominikanische Republik teilt die Insel Hispaniola mit Haiti. Sie ist das touristischste Land der Karibik.",
+    "fun_fact": "Die Dominikanische Republik und Haiti teilen dieselbe Insel – die einzige Insel der Welt, auf der zwei souveräne Staaten nebeneinander existieren."
+  },
+  {
+    "id": "GY",
+    "name": "Guyana",
+    "kontinent": "Südamerika",
+    "koordinaten": [
+      -58.93,
+      4.86
+    ],
+    "schwierigkeit": "schwer",
+    "flagge": "🇬🇾",
+    "einwohner": "0,8 Mio.",
+    "nachbarlaender": [
+      "Venezuela",
+      "Brasilien",
+      "Suriname"
+    ],
+    "info": "Guyana liegt im Norden Südamerikas und ist das einzige englischsprachige Land des Kontinents. Über 80% des Landes sind von Regenwald bedeckt.",
+    "fun_fact": "Guyana ist das einzige englischsprachige Land Südamerikas – trotzdem wird es kulturell der Karibik zugeordnet."
+  }
+]
